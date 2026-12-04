@@ -1,0 +1,31 @@
+* { box-sizing: border-box; margin: 0; padding: 0; font-family: system-ui, sans-serif; }
+body { background: #0f172a; color: #f8fafc; display: flex; justify-content: center; align-items: center; min-height: 100vh; padding: 16px; }
+
+.container { width: 100%; max-width: 840px; display: flex; flex-direction: column; gap: 12px; }
+
+.header { background: #1e293b; border: 1px solid #334155; padding: 14px 20px; border-radius: 10px; display: flex; justify-content: space-between; align-items: center; }
+.header h2 { font-size: 16px; color: #38bdf8; }
+.header p { font-size: 11px; color: #94a3b8; }
+.money-box { text-align: right; }
+.money-box span { font-size: 10px; color: #94a3b8; display: block; }
+.money-box b { font-size: 16px; color: #22c55e; }
+
+.race-box { position: relative; width: 100%; border-radius: 10px; overflow: hidden; border: 1px solid #334155; background: #020617; }
+#gameCanvas { width: 100%; height: auto; display: block; }
+.info-overlay { position: absolute; bottom: 10px; left: 50%; transform: translateX(-50%); background: rgba(15, 23, 42, 0.9); border: 1px solid #334155; padding: 6px 16px; border-radius: 20px; font-size: 12px; color: #38bdf8; white-space: nowrap; }
+
+.controls-panel { background: #1e293b; border: 1px solid #334155; padding: 14px; border-radius: 10px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; align-items: center; }
+@media (max-width: 650px) { .controls-panel { grid-template-columns: 1fr 1fr; } }
+
+.gauge { background: #0f172a; border: 1px solid #334155; padding: 10px; border-radius: 8px; text-align: center; }
+.gauge span { font-size: 10px; color: #94a3b8; display: block; }
+.gauge b { font-size: 18px; color: #fff; }
+
+.btn-group { grid-column: span 1; display: flex; gap: 6px; }
+@media (max-width: 650px) { .btn-group { grid-column: span 2; } }
+
+.btn { background: #334155; color: #fff; border: none; padding: 10px; font-size: 12px; font-weight: 800; border-radius: 6px; cursor: pointer; flex: 1; }
+.btn:hover { background: #475569; }
+.btn.accent { background: #2563eb; }
+.btn.accent:hover { background: #1d4ed8; }
+.btn.danger { background: #dc2626; }
