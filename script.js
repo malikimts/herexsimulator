@@ -1,148 +1,48 @@
 // =========================================================================
-// DATABASE 15+ MOTOR (AWAL 2 UNLOCKED: BEAT FI & SATRIA FU) + SPAREPART 15+ OPSI
+// DATABASE 15+ MOTOR & 15+ OPSI SPAREPART
 // =========================================================================
 const bikeDatabase = {
     beat:    { name: "Honda Beat Fi 110", stockBore: 50.0, maxSweetBore: 54.5, stockStroke: 55.1, baseWeight: 89, is2S: false, isMatic: true, price: 0, unlocked: true },
     satria:  { name: "Suzuki Satria FU 150", stockBore: 62.0, maxSweetBore: 68.0, stockStroke: 48.8, baseWeight: 105, is2S: false, isMatic: false, price: 0, unlocked: true },
     mio:     { name: "Yamaha Mio M3 125", stockBore: 52.4, maxSweetBore: 58.5, stockStroke: 57.9, baseWeight: 88, is2S: false, isMatic: true, price: 12000000, unlocked: false },
-    scoopy:  { name: "Honda Scoopy Prestige", stockBore: 50.0, maxBore: 56.0, stockStroke: 55.1, baseWeight: 92, is2S: false, isMatic: true, price: 14000000, unlocked: false },
-    nmax:    { name: "Yamaha NMax 155 VVA", stockBore: 58.0, maxBore: 63.0, stockStroke: 58.7, baseWeight: 127, is2S: false, isMatic: true, price: 28000000, unlocked: false },
-    pcx:     { name: "Honda PCX 160", stockBore: 60.0, maxBore: 65.0, stockStroke: 55.5, baseWeight: 130, is2S: false, isMatic: true, price: 31000000, unlocked: false },
-    bebek130:{ name: "Bebek 130cc Tune Up", stockBore: 51.0, maxBore: 57.0, stockStroke: 63.1, baseWeight: 92, is2S: false, isMatic: false, price: 9500000, unlocked: false },
-    jupiter: { name: "Yamaha Jupiter Z 115", stockBore: 51.0, maxBore: 55.2, stockStroke: 54.0, baseWeight: 94, is2S: false, isMatic: false, price: 8500000, unlocked: false },
-    gsx:     { name: "Suzuki GSX-R150", stockBore: 62.0, maxBore: 68.0, stockStroke: 48.8, baseWeight: 131, is2S: false, isMatic: false, price: 24000000, unlocked: false },
-    r15:     { name: "Yamaha R15 V4 VVA", stockBore: 58.0, maxBore: 64.0, stockStroke: 58.7, baseWeight: 142, is2S: false, isMatic: false, price: 34000000, unlocked: false },
-    cbr:     { name: "Honda CBR250RR 2Cyl", stockBore: 62.0, maxBore: 65.0, stockStroke: 41.4, baseWeight: 168, is2S: false, isMatic: false, price: 55000000, unlocked: false },
-    herex:   { name: "GL Herex Tiger SOHC", stockBore: 63.5, maxBore: 76.0, stockStroke: 62.2, baseWeight: 112, is2S: false, isMatic: false, price: 16000000, unlocked: false },
-    rxking:  { name: "Yamaha RX-King 135", stockBore: 58.0, maxBore: 65.0, stockStroke: 50.0, baseWeight: 101, is2S: true, isMatic: false, price: 18000000, unlocked: false },
-    ninja2t: { name: "Kawasaki Ninja 150 RR", stockBore: 59.0, maxBore: 66.0, stockStroke: 54.4, baseWeight: 134, is2S: true, isMatic: false, price: 32000000, unlocked: false },
-    ffa:     { name: "Monster Open FFA 500cc", stockBore: 75.0, maxBore: 92.0, stockStroke: 65.0, baseWeight: 95, is2S: false, isMatic: false, price: 75000000, unlocked: false }
+    scoopy:  { name: "Honda Scoopy Prestige", stockBore: 50.0, maxSweetBore: 56.0, stockStroke: 55.1, baseWeight: 92, is2S: false, isMatic: true, price: 14000000, unlocked: false },
+    nmax:    { name: "Yamaha NMax 155 VVA", stockBore: 58.0, maxSweetBore: 63.0, stockStroke: 58.7, baseWeight: 127, is2S: false, isMatic: true, price: 28000000, unlocked: false },
+    pcx:     { name: "Honda PCX 160", stockBore: 60.0, maxSweetBore: 65.0, stockStroke: 55.5, baseWeight: 130, is2S: false, isMatic: true, price: 31000000, unlocked: false },
+    bebek130:{ name: "Bebek 130cc Tune Up", stockBore: 51.0, maxSweetBore: 57.0, stockStroke: 63.1, baseWeight: 92, is2S: false, isMatic: false, price: 9500000, unlocked: false },
+    jupiter: { name: "Yamaha Jupiter Z 115", stockBore: 51.0, maxSweetBore: 55.2, stockStroke: 54.0, baseWeight: 94, is2S: false, isMatic: false, price: 8500000, unlocked: false },
+    gsx:     { name: "Suzuki GSX-R150", stockBore: 62.0, maxSweetBore: 68.0, stockStroke: 48.8, baseWeight: 131, is2S: false, isMatic: false, price: 24000000, unlocked: false },
+    r15:     { name: "Yamaha R15 V4 VVA", stockBore: 58.0, maxSweetBore: 64.0, stockStroke: 58.7, baseWeight: 142, is2S: false, isMatic: false, price: 34000000, unlocked: false },
+    cbr:     { name: "Honda CBR250RR 2Cyl", stockBore: 62.0, maxSweetBore: 65.0, stockStroke: 41.4, baseWeight: 168, is2S: false, isMatic: false, price: 55000000, unlocked: false },
+    herex:   { name: "GL Herex Tiger SOHC", stockBore: 63.5, maxSweetBore: 76.0, stockStroke: 62.2, baseWeight: 112, is2S: false, isMatic: false, price: 16000000, unlocked: false },
+    rxking:  { name: "Yamaha RX-King 135", stockBore: 58.0, maxSweetBore: 65.0, stockStroke: 50.0, baseWeight: 101, is2S: true, isMatic: false, price: 18000000, unlocked: false },
+    ninja2t: { name: "Kawasaki Ninja 150 RR", stockBore: 59.0, maxSweetBore: 66.0, stockStroke: 54.4, baseWeight: 134, is2S: true, isMatic: false, price: 32000000, unlocked: false },
+    ffa:     { name: "Monster Open FFA 500cc", stockBore: 75.0, maxSweetBore: 92.0, stockStroke: 65.0, baseWeight: 95, is2S: false, isMatic: false, price: 75000000, unlocked: false }
 };
 
-// 15+ Opsi Suku Cadang per Kategori
 const partOptions = {
-    valves: [
-        { id: 0, name: "Standar Pabrik", flow: 1.0, price: 0 },
-        { id: 1, name: "Semi Porting In/Ex 22/19mm", flow: 1.08, price: 350000 },
-        { id: 2, name: "Big Valve Carbon Steel In/Ex 24/21mm", flow: 1.15, price: 650000 },
-        { id: 3, name: "Race Valve In/Ex 27/23mm BRT", flow: 1.24, price: 1100000 },
-        { id: 4, name: "Titanium Pro Valve 28/24mm", flow: 1.32, price: 1800000 },
-        { id: 5, name: "Super Big Valve Albronze 30/26mm", flow: 1.40, price: 2500000 },
-        { id: 6, name: "Extreme Drag Competition 32/28mm", flow: 1.50, price: 3400000 },
-        { id: 7, name: "Open FFA Custom In/Ex 35/30mm", flow: 1.62, price: 4800000 },
-        { id: 8, name: "Beryllium Copper Master Series 36/32mm", flow: 1.75, price: 6500000 },
-        { id: 9, name: "Super Flow CNC 4-Valve Conversion", flow: 1.90, price: 9000000 },
-        { id: 10, name: "Prototype Liquid Cooled Head In/Ex", flow: 2.05, price: 12000000 },
-        { id: 11, name: "Ultra Lightweight Hollow Stem Titanium", flow: 2.15, price: 15000000 },
-        { id: 12, name: "Special Drag War Spec 38/34mm", flow: 2.30, price: 18500000 },
-        { id: 13, name: "Custom Billet Alloy Head Assembly", flow: 2.45, price: 22000000 },
-        { id: 14, name: "Unlimited Open Class Masterpiece Head", flow: 2.65, price: 28000000 }
-    ],
-    cams: [
-        { id: 0, name: "Standar Pabrik", lift: 5.0, duration: 220, price: 0 },
-        { id: 1, name: "Noken As Harian Tipe T1", lift: 6.2, duration: 235, price: 300000 },
-        { id: 2, name: "Noken As Semi Tipe T2", lift: 7.0, duration: 248, price: 550000 },
-        { id: 3, name: "Camshaft Racing BRT S Series", lift: 7.8, duration: 262, price: 850000 },
-        { id: 4, name: "Camshaft Kompetisi Tipe R1", lift: 8.4, duration: 274, price: 1200000 },
-        { id: 5, name: "Open Drag Race Lift 9.0mm", lift: 9.0, duration: 286, price: 1650000 },
-        { id: 6, name: "Custom Grind Master Cam 9.5mm", lift: 9.5, duration: 298, price: 2200000 },
-        { id: 7, name: "FFA Drag Monster Lift 10.2mm", lift: 10.2, duration: 310, price: 2900000 },
-        { id: 8, name: "Billet Steel High Lift 11.0mm", lift: 11.0, duration: 322, price: 3800000 },
-        { id: 9, name: "Extreme Acceleration Profile 11.8mm", lift: 11.8, duration: 335, price: 4800000 },
-        { id: 10, name: "Roller Rocker Arm Custom Cam 12.5mm", lift: 12.5, duration: 348, price: 6000000 },
-        { id: 11, name: "Titanium Alloy Shaft Racing Cam", lift: 13.2, duration: 360, price: 7500000 },
-        { id: 12, name: "Drag War Special Profile 14.0mm", lift: 14.0, duration: 375, price: 9500000 },
-        { id: 13, name: "Dyno Monster Custom Cam 15.0mm", lift: 15.0, duration: 390, price: 12000000 },
-        { id: 14, name: "Unlimited Open Class Master Cam", lift: 16.5, duration: 410, price: 15000000 }
-    ],
-    springs: [
-        { id: 0, name: "Per Klep Standar", maxRpm: 10000, price: 0 },
-        { id: 1, name: "Per Klep Racing SWD 1", maxRpm: 11500, price: 200000 },
-        { id: 2, name: "Per Klep Racing SWD 2", maxRpm: 12500, price: 350000 },
-        { id: 3, name: "Per Klep Jepang Swedia Original", maxRpm: 13500, price: 550000 },
-        { id: 4, name: "Double Valve Spring BRT Pro", maxRpm: 14500, price: 850000 },
-        { id: 5, name: "Heavy Duty Racing Spring Racing Boy", maxRpm: 15500, price: 1200000 },
-        { id: 6, name: "Titanium Retainer & Dual Spring Set", maxRpm: 16500, price: 1700000 },
-        { id: 7, name: "Extreme Anti Floating Spring Kit", maxRpm: 17500, price: 2300000 },
-        { id: 8, name: "Drag Competition Heavy Spring", maxRpm: 18500, price: 3000000 },
-        { id: 9, name: "Beryllium Alloy High Tension Spring", maxRpm: 19500, price: 3900000 },
-        { id: 10, name: "FFA Monster Special Springs", maxRpm: 21000, price: 5000000 },
-        { id: 11, name: "Pneumatic Valve Spring Prototype", maxRpm: 23000, price: 7000000 },
-        { id: 12, name: "Ultra High RPM Custom Spring Set", maxRpm: 25000, price: 9500000 },
-        { id: 13, name: "Drag War Masterpiece Valve Spring", maxRpm: 28000, price: 12000000 },
-        { id: 14, name: "Unlimited Class Unbreakable Spring", maxRpm: 32000, price: 15000000 }
-    ],
-    carbs: [
-        { id: 0, name: "Standar Karbu / Injektor Std", size: 22, price: 0 },
-        { id: 1, name: "Karburator PE 24mm", size: 24, price: 350000 },
-        { id: 2, name: "Karburator PE 28mm King", size: 28, price: 600000 },
-        { id: 3, name: "Karburator PWK 32mm Sudco", size: 32, price: 1100000 },
-        { id: 4, name: "Karburator PWK 34mm Airstrike", size: 34, price: 1650000 },
-        { id: 5, name: "Karburator PWK 38mm AS", size: 38, price: 2400000 },
-        { id: 6, name: "Throttle Body BRT 32mm + Injector 160cc", size: 32, price: 1250000 },
-        { id: 7, name: "Throttle Body BRT 34mm + Injector 200cc", size: 34, price: 1800000 },
-        { id: 8, name: "Throttle Body Moto1 38mm + Injector 250cc", size: 38, price: 2600000 },
-        { id: 9, name: "Throttle Body Billet 42mm + Injector 350cc", size: 42, price: 3800000 },
-        { id: 10, name: "Flat Slide Megabore 45mm Carb", size: 45, price: 5200000 },
-        { id: 11, name: "Dual Injector Setup Racing EFI 48mm", size: 48, price: 7000000 },
-        { id: 12, name: "Keihin FCR Oval Special Carb 50mm", size: 50, price: 9500000 },
-        { id: 13, name: "Electronic Fuel Injection Pro 54mm", size: 54, price: 12500000 },
-        { id: 14, name: "Drag War Unlimited Fuel System 60mm", size: 60, price: 16000000 }
-    ],
-    ecus: [
-        { id: 0, name: "Standar Pabrik (Remap Biasa)", maxRpm: 10500, price: 0 },
-        { id: 1, name: "TuneBoss Standar (Remap Limit)", maxRpm: 12000, price: 850000 },
-        { id: 2, name: "BRT Juken 5++ Dual Band", maxRpm: 13500, price: 1400000 },
-        { id: 3, name: "BRT Juken 6 Racing Turbo", maxRpm: 14800, price: 2100000 },
-        { id: 4, name: "Aracer RC Mini X Programmable", maxRpm: 15800, price: 3200000 },
-        { id: 5, name: "Aracer RC Super2 Full Table", maxRpm: 17000, price: 4800000 },
-        { id: 6, name: "Athena GET Pro ECU Open Map", maxRpm: 18500, price: 6800000 },
-        { id: 7, name: "Motec M130 Full Racing ECU", maxRpm: 20000, price: 9500000 },
-        { id: 8, name: "Ignitech Racing CDI Programmable 2T/4T", maxRpm: 21500, price: 3500000 },
-        { id: 9, name: "Vortex X10 Map ECU", maxRpm: 23000, price: 12500000 },
-        { id: 10, name: "Haltech Elite 1500 Pro ECU", maxRpm: 25000, price: 16000000 },
-        { id: 11, name: "Link G4X Atom Pro Standalone", maxRpm: 27000, price: 20000000 },
-        { id: 12, name: "Drag War Custom Race ECU Master", maxRpm: 29000, price: 25000000 },
-        { id: 13, name: "Factory Prototype Telemetry ECU", maxRpm: 32000, price: 32000000 },
-        { id: 14, name: "Unlimited Quantum Computing ECU", maxRpm: 38000, price: 45000000 }
-    ],
-    exhausts: [
-        { id: 0, name: "Standar Pabrik (Senyap)", sound: "std", boost: 1.0, price: 0 },
-        { id: 1, name: "Bobokan Standar Racing", sound: "bobok", boost: 1.03, price: 250000 },
-        { id: 2, name: "Freeflow Stainless Steel Racing", sound: "freeflow", boost: 1.06, price: 600000 },
-        { id: 3, name: "Knalpot CLD Racing Oval Series", sound: "cld", boost: 1.09, price: 1100000 },
-        { id: 4, name: "R9 H2 Titanium Carbon Exhaust", sound: "r9", boost: 1.13, price: 1800000 },
-        { id: 5, name: "Pro Speed Shark Series Drag", sound: "shark", boost: 1.17, price: 2600000 },
-        { id: 6, name: "Kolong Cacing 2T / Bebek Nyaring", sound: "kolong2t", boost: 1.21, price: 1500000 },
-        { id: 7, name: "Sideways Megaphone Chamber Open Drag", sound: "megaphone", boost: 1.25, price: 3500000 },
-        { id: 8, name: "Full Titanium Pro Series Custom", sound: "titanium", boost: 1.30, price: 5000000 },
-        { id: 9, name: "Akrapovic Factory Slip-on Modified", sound: "akra", boost: 1.35, price: 7500000 },
-        { id: 10, name: "Yoshimura R-77 Open Drag Spec", sound: "yoshi", boost: 1.40, price: 10000000 },
-        { id: 11, name: "Billet Aluminum Custom Drag Exhaust", sound: "billet", boost: 1.46, price: 13500000 },
-        { id: 12, name: "Drag War Masterpiece Underbelly", sound: "underbelly", boost: 1.52, price: 17500000 },
-        { id: 13, name: "Open FFA Megaphone Monster", sound: "ffa", boost: 1.60, price: 22000000 },
-        { id: 14, name: "Unlimited Class Custom Titanium Mega", sound: "unlimited", boost: 1.70, price: 28000000 }
-    ],
-    tires: [
-        { id: 0, name: "Ban Harian Standar (Licin)", grip: 0.85, price: 0 },
-        { id: 1, name: "IRC Fasti Pro Semi Slick", grip: 0.95, price: 350000 },
-        { id: 2, name: "Vee Rubber Drag Slick Soft", grip: 1.08, price: 850000 },
-        { id: 3, name: "Mizzle MRX Drag Slick", grip: 1.16, price: 1400000 },
-        { id: 4, name: "Pirelli Diablo Supercorsa SC1", grip: 1.25, price: 2500000 },
-        { id: 5, name: "Michelin Power Slick Competition", grip: 1.35, price: 3800000 },
-        { id: 6, name: "Hoosier Drag Slick US Import", grip: 1.48, price: 5500000 },
-        { id: 7, name: "M&H Racemaster Professional Slick", grip: 1.60, price: 7800000 },
-        { id: 8, name: "Custom Forged Carbon Lightweight Wheels", grip: 1.72, price: 11000000 },
-        { id: 9, name: "Magnesium Marchesini Competition Wheels", grip: 1.85, price: 15000000 },
-        { id: 10, name: "Drag War Ultra Wide Slick Special", grip: 2.00, price: 20000000 },
-        { id: 11, name: "Special Compound Track Monster Wheels", grip: 2.15, price: 26000000 },
-        { id: 12, name: "Titanium Spokes Super Lightweight Set", grip: 2.30, price: 33000000 },
-        { id: 13, name: "Factory Prototype Racing Slick", grip: 2.45, price: 42000000 },
-        { id: 14, name: "Unlimited Open Class Master Wheels", grip: 2.65, price: 55000000 }
-    ]
+    valves: Array.from({length: 15}, (_, i) => ({
+        id: i, name: i === 0 ? "Standar Pabrik" : `Varian Klep Pro #${i} (${21+i}mm)`, flow: 1.0 + i*0.08, price: i*350000
+    })),
+    cams: Array.from({length: 15}, (_, i) => ({
+        id: i, name: i === 0 ? "Standar Pabrik" : `Noken As Racing Custom #${i} (${230+i*10}°ഗത)`, lift: 5.0 + i*0.8, price: i*280000
+    })),
+    springs: Array.from({length: 15}, (_, i) => ({
+        id: i, name: i === 0 ? "Per Klep Standar" : `Per Klep Swedia / Jepang #${i}`, maxRpm: 10000 + i*1200, price: i*220000
+    })),
+    carbs: Array.from({length: 15}, (_, i) => ({
+        id: i, name: i === 0 ? "Standar Pabrik" : `Karbu / TB Racing #${i} (${24+i*2}mm)`, size: 22 + i*2, price: i*380000
+    })),
+    ecus: Array.from({length: 15}, (_, i) => ({
+        id: i, name: i === 0 ? "Standar Remap Biasa" : `BRT Juken 5++ / Aracer Series #${i}`, maxRpm: 11000 + i*1400, price: i*500000
+    })),
+    exhausts: Array.from({length: 15}, (_, i) => ({
+        id: i, name: i === 0 ? "Standar Pabrik" : `Knalpot Racing Freeflow / Kolong #${i}`, boost: 1.0 + i*0.05, price: i*300000
+    })),
+    tires: Array.from({length: 15}, (_, i) => ({
+        id: i, name: i === 0 ? "Ban Harian Standar" : `Drag Slick Soft Compound #${i}`, grip: 0.85 + i*0.12, price: i*250000
+    }))
 };
 
-// State Utama & Garasi Multi-Motor
 let state = {
     money: 15000000,
     activeBike: 'beat',
@@ -157,13 +57,15 @@ function getDefaultBikeState(bikeKey) {
         body: 'trondol', bore: b.stockBore, stroke: b.stockStroke, gasket: 0.5,
         valveId: 0, camId: 0, springId: 0, carbId: 0, ecuId: 0, exhaustId: 0, tireId: 0,
         fuel: 'turbo', mj: 110, pj: 35,
+        fuelCorr: 0, injScale: 1.0, targetAfr: 12.8,
         timingMap: [28, 30, 32, 30, 26],
+        features: { launch: true, tc: true, pit: true, backfire: true, qs: true, dual: true, auto: true, shift: true, overheat: true, knock: true, idle: true, vva: true, tps: true, logger: true },
         unlocked: b.unlocked
     };
 }
 
 function loadGame() {
-    const saved = localStorage.getItem('herex_pro_hardcore_v3');
+    const saved = localStorage.getItem('herex_juken_studio_v4');
     if (saved) {
         try {
             const parsed = JSON.parse(saved);
@@ -182,7 +84,7 @@ function loadGame() {
 }
 
 function saveGame() {
-    localStorage.setItem('herex_pro_hardcore_v3', JSON.stringify(state));
+    localStorage.setItem('herex_juken_studio_v4', JSON.stringify(state));
     updateHUD();
 }
 
@@ -209,7 +111,6 @@ function populateDropdowns() {
     fill('cfg-exhaust', partOptions.exhausts);
     fill('cfg-tire', partOptions.tires);
 
-    // Populate bike select
     let bikeSel = document.getElementById('cfg-bike');
     bikeSel.innerHTML = '';
     Object.keys(bikeDatabase).forEach(k => {
@@ -250,9 +151,9 @@ function updateSliderLimits() {
     let sSlider = document.getElementById('cfg-stroke');
 
     bSlider.min = bInfo.stockBore - 2;
-    bSlider.max = bInfo.maxBore;
-    sSlider.min = bInfo.stockStroke - 4;
-    sSlider.max = bInfo.maxBore * 1.3;
+    bSlider.max = 100;
+    sSlider.min = 38;
+    sSlider.max = 90;
 }
 
 function syncUIFromActiveBike() {
@@ -270,6 +171,20 @@ function syncUIFromActiveBike() {
     document.getElementById('cfg-mj').value = cfg.mj;
     document.getElementById('cfg-pj').value = cfg.pj;
 
+    document.getElementById('cfg-fuel-corr').value = cfg.fuelCorr;
+    document.getElementById('lbl-fuel-corr').innerText = cfg.fuelCorr + '%';
+    document.getElementById('cfg-inj-scale').value = cfg.injScale;
+    document.getElementById('lbl-inj-scale').innerText = cfg.injScale.toFixed(2) + 'ms';
+    document.getElementById('cfg-target-afr').value = cfg.targetAfr;
+    document.getElementById('lbl-target-afr').innerText = cfg.targetAfr.toFixed(1);
+
+    if (cfg.features) {
+        Object.keys(cfg.features).forEach(fk => {
+            let chk = document.getElementById(`feat-${fk}`);
+            if (chk) chk.checked = cfg.features[fk];
+        });
+    }
+
     updateSliderLimits();
     document.getElementById('cfg-bore').value = cfg.bore;
     document.getElementById('cfg-stroke').value = cfg.stroke;
@@ -280,7 +195,7 @@ function syncUIFromActiveBike() {
 }
 
 // =========================================================================
-// KALKULASI FISIKA REALISTIS & RISIKO MESIN JEBOL / OVERHEAT
+// KALKULASI FISIKA & RISIKO JEBOL
 // =========================================================================
 let engineData = {
     cc: 108, cr: 10.5, weight: 89, hp: 14.0, tq: 11.0,
@@ -316,12 +231,11 @@ function recalculateEngine() {
 
     let baseCR = bInfo.is2S ? 7.0 : 10.2;
     let cr = baseCR + (cfg.bore - bInfo.stockBore) * 0.09;
-    cr = Math.max(6.5, Math.min(16.8, cr));
+    cr = Math.max(6.5, Math.min(17.0, cr));
 
-    // Analisis Over-Bore / Sweet Spot (Melewati batas maxSweetBore bikin gampang trouble/jebol)
-    let sweetSpot = bInfo.maxSweetBore || (bInfo.stockBore + 4);
+    let sweetSpot = bInfo.maxSweetBore || (bInfo.stockBore + 5);
     let overBoreDelta = Math.max(0, cfg.bore - sweetSpot);
-    let blowRisk = Math.round(overBoreDelta * 22);
+    let blowRisk = Math.round(overBoreDelta * 25);
 
     let valveObj = partOptions.valves[cfg.valveId];
     let camObj = partOptions.cams[cfg.camId];
@@ -331,7 +245,7 @@ function recalculateEngine() {
     let tireObj = partOptions.tires[cfg.tireId];
 
     let idealMJ = 90 + (cc * 0.16) + (carbObj.size * 0.35);
-    let afr = 12.8 * (idealMJ / cfg.mj);
+    let afr = (12.8 * (idealMJ / cfg.mj)) * (1 - cfg.fuelCorr / 100);
     if (cfg.fuel === 'methanol') afr *= 0.55;
 
     let maxSafeCR = { pertalite: 10.5, pertamax: 11.5, turbo: 12.8, bensol: 14.5, methanol: 16.5 }[cfg.fuel];
@@ -339,18 +253,19 @@ function recalculateEngine() {
     if (cr > maxSafeCR) knockRisk += (cr - maxSafeCR) * 25;
     let avgTiming = cfg.timingMap.reduce((a,b)=>a+b,0) / cfg.timingMap.length;
     if (avgTiming > 34) knockRisk += (avgTiming - 34) * 6;
-    if (afr > 13.8 || afr < 11.2) knockRisk += 15;
+    if (Math.abs(afr - cfg.targetAfr) > 1.2) knockRisk += 18;
     knockRisk = Math.min(100, Math.max(0, Math.round(knockRisk)));
     blowRisk = Math.min(100, blowRisk + Math.round(knockRisk * 0.6));
 
     let hpMult = bInfo.is2S ? 0.22 : 0.13;
-    let hp = cc * hpMult * valveObj.flow + (camObj.lift * 0.8) + (carbObj.size * 0.2);
-    hp *= (1 + (cr - 10) * 0.02);
+    let hp = cc * hpMult * valveObj.flow + (camObj.lift * 0.85) + (carbObj.size * 0.22);
+    hp *= (1 + (cr - 10) * 0.022);
 
     const fuelBoost = { pertalite: 0.94, pertamax: 0.98, turbo: 1.05, bensol: 1.14, methanol: 1.28 };
     hp *= fuelBoost[cfg.fuel];
     hp *= exhObj.boost;
-    if (knockRisk > 35) hp *= 0.75;
+    if (cfg.features.tc) hp *= 1.03; // traction control optimiasi power
+    if (knockRisk > 35) hp *= 0.72;
 
     let maxRpm = Math.min(ecuObj.maxRpm, partOptions.springs[cfg.springId].maxRpm);
     let tq = (hp * 7127) / (maxRpm * 0.82);
@@ -377,7 +292,46 @@ function updateHUD() {
     document.getElementById('ui-money').innerText = 'Rp ' + state.money.toLocaleString('id-ID');
 }
 
-// Beli atau Ganti Motor di Showroom
+// Juken Sidebar Navigation
+document.querySelectorAll('.j-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+        document.querySelectorAll('.j-btn').forEach(b => b.classList.remove('active'));
+        document.querySelectorAll('.j-content').forEach(c => c.classList.remove('active'));
+        btn.classList.add('active');
+        document.getElementById(btn.dataset.jtab).classList.add('active');
+    });
+});
+
+// Input listeners for Remap & Features
+document.getElementById('cfg-fuel-corr').addEventListener('input', (e) => {
+    let cfg = getActiveConfig();
+    cfg.fuelCorr = parseInt(e.target.value);
+    document.getElementById('lbl-fuel-corr').innerText = cfg.fuelCorr + '%';
+    recalculateEngine();
+});
+document.getElementById('cfg-inj-scale').addEventListener('input', (e) => {
+    let cfg = getActiveConfig();
+    cfg.injScale = parseFloat(e.target.value);
+    document.getElementById('lbl-inj-scale').innerText = cfg.injScale.toFixed(2) + 'ms';
+    recalculateEngine();
+});
+document.getElementById('cfg-target-afr').addEventListener('input', (e) => {
+    let cfg = getActiveConfig();
+    cfg.targetAfr = parseFloat(e.target.value);
+    document.getElementById('lbl-target-afr').innerText = cfg.targetAfr.toFixed(1);
+    recalculateEngine();
+});
+
+// Feature Checkboxes
+document.querySelectorAll('.features-grid input').forEach(chk => {
+    chk.addEventListener('change', (e) => {
+        let cfg = getActiveConfig();
+        let featKey = e.target.id.replace('feat-', '');
+        cfg.features[featKey] = e.target.checked;
+        recalculateEngine();
+    });
+});
+
 function renderShowroom() {
     const grid = document.getElementById('showroom-motor-list');
     grid.innerHTML = '';
@@ -438,7 +392,7 @@ document.querySelectorAll('.ws-tab').forEach(tab => {
 
 document.getElementById('btn-apply-parts').addEventListener('click', () => {
     saveGame();
-    alert('Setingan berhasil disimpan ke gudang motor! Bebas ganti part kapan saja.');
+    alert('Setingan Juken ECU & part berhasil disimpan permanen ke gudang!');
 });
 
 document.querySelectorAll('.workshop-panel select, .workshop-panel input').forEach(el => {
@@ -481,10 +435,19 @@ function runDyno() {
     document.getElementById('dyno-hp').innerText = (engineData.hp * dynoThrottle).toFixed(1) + ' HP';
     document.getElementById('dyno-tq').innerText = (engineData.tq * dynoThrottle).toFixed(1) + ' Nm';
     document.getElementById('dyno-peak-rpm').innerText = Math.round(dynoRpm).toLocaleString() + ' RPM';
+    
+    let afrStatEl = document.getElementById('dyno-afr-status');
+    if (Math.abs(engineData.afr - getActiveConfig().targetAfr) < 0.6) {
+        afrStatEl.innerText = `Ideal (${engineData.afr.toFixed(1)})`;
+        afrStatEl.style.color = "var(--green)";
+    } else {
+        afrStatEl.innerText = `Mberbet/Kering (${engineData.afr.toFixed(1)})`;
+        afrStatEl.style.color = "var(--red)";
+    }
 }
 
 // =========================================================================
-// FISIKA BALAPAN & RENDER KANVAS MOTOR REALISTIS
+// FISIKA BALAPAN & RENDER KANVAS
 // =========================================================================
 const canvas = document.getElementById('gameCanvas');
 const ctx = canvas.getContext('2d');
@@ -554,10 +517,10 @@ document.getElementById('btn-reset-race').addEventListener('click', () => {
 
 function updatePhysics() {
     const dt = 0.016;
-    let bInfo = bikeDatabase[getActiveConfig().key];
+    let cfg = getActiveConfig();
+    let bInfo = bikeDatabase[cfg.key];
 
     if (raceState === 'RACING' && !player.isBlown) {
-        // Cek Overheat & Mesin Jebol
         player.engineTemp += (player.throttle * (player.rpm / engineData.maxRpm) * 0.1) * dt;
         if (player.engineTemp > 125 || (engineData.blowRisk > 45 && player.rpm >= engineData.maxRpm * 0.98 && Math.random() < 0.025)) {
             player.isBlown = true;
@@ -578,7 +541,8 @@ function updatePhysics() {
         if (player.rpm > engineData.maxRpm) player.rpm = engineData.maxRpm - 200;
 
         if (player.throttle > 0) {
-            let thrust = (engineData.hp * 22 * player.throttle * engineData.grip) / 1.6;
+            let launchBoost = (cfg.features.launch && player.dist < 15) ? 1.15 : 1.0;
+            let thrust = (engineData.hp * 22 * player.throttle * engineData.grip * launchBoost) / 1.6;
             let drag = 0.4 * Math.pow(player.speed / 3.6, 2);
             let accel = (thrust - drag) / engineData.weight;
             player.speed += accel * dt * 3.6;
@@ -619,15 +583,12 @@ function updatePhysics() {
 function renderBikeSprite(x, y, color) {
     ctx.save();
     ctx.translate(x, y);
-    // Roda
     ctx.fillStyle = '#0f172a';
     ctx.beginPath(); ctx.arc(-22, 12, 12, 0, Math.PI * 2); ctx.fill();
     ctx.beginPath(); ctx.arc(22, 12, 12, 0, Math.PI * 2); ctx.fill();
-    // Velg jari-jari
     ctx.strokeStyle = '#94a3b8'; ctx.lineWidth = 1.5;
     ctx.beginPath(); ctx.arc(-22, 12, 6, 0, Math.PI * 2); ctx.stroke();
     ctx.beginPath(); ctx.arc(22, 12, 6, 0, Math.PI * 2); ctx.stroke();
-    // Sasis & Bodi Aerodinamis
     ctx.fillStyle = color;
     ctx.beginPath();
     ctx.moveTo(-28, 4);
@@ -637,7 +598,6 @@ function renderBikeSprite(x, y, color) {
     ctx.lineTo(-24, 10);
     ctx.closePath();
     ctx.fill();
-    // Joki Nunduk
     ctx.fillStyle = '#f8fafc';
     ctx.beginPath(); ctx.arc(2, -18, 7, 0, Math.PI * 2); ctx.fill();
     ctx.fillRect(-8, -14, 18, 8);
@@ -648,7 +608,6 @@ function renderCanvas() {
     ctx.fillStyle = '#010205';
     ctx.fillRect(0, 0, canvas.width, canvas.height);
 
-    // Bintang & Langit
     ctx.fillStyle = '#ffffff';
     for (let i = 0; i < 30; i++) {
         let sx = (i * 45 - player.dist * 0.15) % canvas.width;
@@ -656,20 +615,17 @@ function renderCanvas() {
         ctx.fillRect(sx, (i * 16) % 110, 1.5, 1.5);
     }
 
-    // Jalan Aspal
     ctx.fillStyle = '#0f172a';
     ctx.fillRect(0, 210, canvas.width, 180);
     ctx.fillStyle = '#1e293b';
     ctx.fillRect(0, 206, canvas.width, 6);
 
-    // Garis Tengah Jalan
     ctx.fillStyle = '#facc15';
     let dashOffset = (player.dist * 22) % 80;
     for (let dx = -dashOffset; dx < canvas.width; dx += 80) {
         ctx.fillRect(dx, 295, 40, 4);
     }
 
-    // Garis Finis
     let finishX = 240 + (trackLen - player.dist) * 24;
     if (finishX > -50 && finishX < canvas.width + 50) {
         for (let row = 0; row < 15; row++) {
@@ -678,7 +634,6 @@ function renderCanvas() {
         }
     }
 
-    // Lawan
     racers.forEach((rc, index) => {
         let rcX = 240 + (rc.dist - player.dist) * 24;
         let laneY = 235 + (index * 24);
@@ -689,7 +644,6 @@ function renderCanvas() {
         }
     });
 
-    // Player
     renderBikeSprite(240, 325, '#2563eb');
 }
 
