@@ -264,7 +264,7 @@ function recalculateEngine() {
     const fuelBoost = { pertalite: 0.94, pertamax: 0.98, turbo: 1.05, bensol: 1.14, methanol: 1.28 };
     hp *= fuelBoost[cfg.fuel];
     hp *= exhObj.boost;
-    if (cfg.features.tc) hp *= 1.03; // traction control optimiasi power
+    if (cfg.features.tc) hp *= 1.03;
     if (knockRisk > 35) hp *= 0.72;
 
     let maxRpm = Math.min(ecuObj.maxRpm, partOptions.springs[cfg.springId].maxRpm);
@@ -302,7 +302,6 @@ document.querySelectorAll('.j-btn').forEach(btn => {
     });
 });
 
-// Input listeners for Remap & Features
 document.getElementById('cfg-fuel-corr').addEventListener('input', (e) => {
     let cfg = getActiveConfig();
     cfg.fuelCorr = parseInt(e.target.value);
@@ -322,7 +321,6 @@ document.getElementById('cfg-target-afr').addEventListener('input', (e) => {
     recalculateEngine();
 });
 
-// Feature Checkboxes
 document.querySelectorAll('.features-grid input').forEach(chk => {
     chk.addEventListener('change', (e) => {
         let cfg = getActiveConfig();
