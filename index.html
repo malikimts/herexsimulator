@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ultimate Herex & Matic Drag Workshop Simulator</title>
+    <title>Ultimate Realistic Herex & Drag Workshop Simulator Pro</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -12,37 +12,36 @@
   <!-- TOPBAR HUD -->
   <header class="topbar">
     <div class="brand">
-      <div class="brand-badge">GARAGE & DYNO PRO</div>
+      <div class="brand-badge">HARDCORE TUNING</div>
       <div>
-        <h1>SIMULATOR BENGKEL & LIARAN INDONESIA</h1>
-        <p class="subtitle">Multi-Garage • ECU Remap Table • Interactive Dyno • Drag War 6 Motor</p>
+        <h1>SIMULATOR BENGKEL & LIARAN INDONESIA PRO</h1>
+        <p class="subtitle">Juken ECU Mapping • Thermal Engine Blow • Real Physics • Multi-Garage</p>
       </div>
     </div>
     <div class="hud-stats">
-      <div class="stat-pill"><span class="label">KAS BENGKEL</span><span class="val money" id="ui-money">Rp 50.000.000</span></div>
-      <div class="stat-pill"><span class="label">MOTOR AKTIF</span><span class="val spec" id="ui-active-motor">Satria FU 150</span></div>
-      <div class="stat-pill"><span class="label">STATUS MESIN</span><span class="val spec" id="ui-status" style="color:var(--green);">SEHAT</span></div>
+      <div class="stat-pill"><span class="label">KAS BENGKEL</span><span class="val money" id="ui-money">Rp 15.000.000</span></div>
+      <div class="stat-pill"><span class="label">MOTOR AKTIF</span><span class="val spec" id="ui-active-motor">Honda Beat Fi 110</span></div>
+      <div class="stat-pill"><span class="label">KESEHATAN MESIN</span><span class="val spec" id="ui-health" style="color:var(--green);">100% (Prima)</span></div>
     </div>
   </header>
 
   <main class="workspace">
-    <!-- LEFT PANEL: TRACK / GARAGE / DYNO -->
+    <!-- LEFT PANEL -->
     <section class="track-panel">
-      <!-- NAVIGATION SUB-MODE -->
       <div class="mode-nav">
         <button class="mode-btn active" data-mode="track">🏁 LINTASAN / LIARAN</button>
-        <button class="mode-btn" data-mode="dyno">⚡ RUANG DYNO</button>
-        <button class="mode-btn" data-mode="garage">🏍️ GARASI SAYA</button>
+        <button class="mode-btn" data-mode="dyno">⚡ DYNO & TEST BENCH</button>
+        <button class="mode-btn" data-mode="garage">🏍️ SHOWROOM & GARASI</button>
       </div>
 
-      <!-- VIEW 1: TRACK & RACING -->
+      <!-- VIEW 1: TRACK -->
       <div class="view-section active" id="view-track">
         <div class="race-controls-top">
           <div class="opponent-selector">
-            <span class="ctrl-label">MODE BALAP:</span>
+            <span class="ctrl-label">LAWN / MODE:</span>
             <select id="sel-race-mode">
-              <option value="single">Duel 1 vs 1 (Resmi)</option>
-              <option value="liaran" selected>Liaran Malam (3-6 Motor Sekaligus)</option>
+              <option value="single">Duel 1 vs 1 Resmi</option>
+              <option value="liaran" selected>Liaran Malam (3-6 Motor Lawan)</option>
             </select>
           </div>
           <div class="race-actions">
@@ -51,11 +50,11 @@
               <select id="sel-track-len">
                 <option value="201">201 Meter</option>
                 <option value="402">402 Meter</option>
-                <option value="500" selected>500 Meter (Liaran)</option>
-                <option value="1200">1200 Meter</option>
+                <option value="500" selected>500 Meter Liaran</option>
+                <option value="1200">1200 Meter Full Nafas</option>
               </select>
             </div>
-            <button id="btn-start-race" class="btn-primary">🏁 MULAI BALAP</button>
+            <button id="btn-start-race" class="btn-primary">🏁 START BALAP</button>
             <button id="btn-reset-race" class="btn-danger" style="display:none;">↺ KEMBALI</button>
           </div>
         </div>
@@ -70,7 +69,7 @@
             <div class="bulb green" id="bulb-go"></div>
           </div>
           <div class="race-status-banner" id="race-banner">
-            SIAPKAN SETINGAN DI BENGKEL KANAN, LALU MULAI BALAPAN!
+            PANASKAN BAN DENGAN BURNOUT [B] SEBELUM LAMPU START HIJAU!
           </div>
         </div>
 
@@ -80,22 +79,22 @@
               <div class="g-title">PUTARAN MESIN</div>
               <div class="g-value" id="tel-rpm">1.500</div>
               <div class="rpm-bar-bg"><div class="rpm-bar-fill" id="tel-rpm-bar"></div></div>
-              <div class="g-sub" id="tel-limiter">Redline: 12.000 RPM</div>
+              <div class="g-sub" id="tel-limiter">Redline: 11.000 RPM</div>
             </div>
             <div class="gauge-box">
               <div class="g-title">KECEPATAN</div>
               <div class="g-value speed" id="tel-speed">0.0 <small>km/j</small></div>
-              <div class="g-sub" id="tel-dist">Jarak: 0.0 / 500.0 m</div>
+              <div class="g-sub" id="tel-dist">Jarak: 0.0 / 500m</div>
             </div>
             <div class="gauge-box gear-box">
               <div class="g-title">TRANSMISI</div>
-              <div class="g-gear" id="tel-gear">N</div>
+              <div class="g-gear" id="tel-gear">AT</div>
               <div class="g-sub" id="tel-tire">Ban: 30°C</div>
             </div>
             <div class="gauge-box">
-              <div class="g-title">SUHU & AFR</div>
+              <div class="g-title">SUHU & DETONASI</div>
               <div class="g-value temp" id="tel-temp">75°C</div>
-              <div class="g-sub" id="tel-afr">AFR: 12.8</div>
+              <div class="g-sub" id="tel-knock">Ngelitik: 0%</div>
             </div>
           </div>
 
@@ -114,79 +113,70 @@
         </div>
       </div>
 
-      <!-- VIEW 2: INTERACTIVE DYNO ROOM -->
+      <!-- VIEW 2: DYNO & JUKEN ECU MAPPING -->
       <div class="view-section" id="view-dyno">
-        <div class="card" style="height:100%; display:flex; flex-direction:column; gap:10px;">
-          <h3>Ruang Dynojet 250i (Live Interactive Gas & Tuning)</h3>
-          <p class="hint">Tarik gas di dyno untuk mencari peak power RPM terbaik. Perhatikan kurva Horsepower (Biru) dan Torsi (Kuning).</p>
+        <div class="card" style="display:flex; flex-direction:column; gap:8px;">
+          <h3>Dynojet & Juken ECU Mapping Studio</h3>
+          <p class="hint">Tarik gas dyno untuk menguji tenaga (HP/Torsi) dan lihat grafik kurva pembakaran secara real-time.</p>
           <div class="dyno-screen-box">
-            <canvas id="dynoCanvas" width="850" height="260"></canvas>
+            <canvas id="dynoCanvas" width="850" height="220"></canvas>
           </div>
           <div class="calc-grid">
-            <div class="calc-item"><span>HP Puncak</span><b id="dyno-hp">0.0 HP</b></div>
-            <div class="calc-item"><span>Torsi Puncak</span><b id="dyno-tq">0.0 Nm</b></div>
-            <div class="calc-item"><span>RPM Peak Power</span><b id="dyno-peak-rpm">0 RPM</b></div>
-            <div class="calc-item"><span>Suhu Roller</span><b id="dyno-temp">35°C</b></div>
+            <div class="calc-item"><span>Peak HP</span><b id="dyno-hp">0.0 HP</b></div>
+            <div class="calc-item"><span>Peak Torsi</span><b id="dyno-tq">0.0 Nm</b></div>
+            <div class="calc-item"><span>Peak RPM</span><b id="dyno-peak-rpm">0 RPM</b></div>
+            <div class="calc-item"><span>AFR Status</span><b id="dyno-afr-status" style="color:var(--green);">Ideal (12.8)</b></div>
           </div>
-          <div style="display:flex; gap:10px; margin-top:5px;">
-            <button id="btn-dyno-gas" class="btn-primary" style="flex:2; padding:12px;">🕹️ TAHAN GAS DYNO (OTOMATIS / MANUAL)</button>
+          <div style="display:flex; gap:8px;">
+            <button id="btn-dyno-gas" class="btn-primary" style="flex:2; padding:10px;">🕹️ TAHAN GAS DYNO (TEST RUN)</button>
             <button id="btn-dyno-stop" class="btn-danger" style="flex:1;">LEPAS GAS</button>
           </div>
         </div>
       </div>
 
-      <!-- VIEW 3: GARAGE MOTOR LIST -->
+      <!-- VIEW 3: SHOWROOM & GARAGE -->
       <div class="view-section" id="view-garage">
         <div class="card">
-          <h3>Garasi Kendaraan Anda</h3>
-          <p class="hint">Setiap motor memiliki penyimpanan sparepart dan setingan sendiri yang tersimpan otomatis.</p>
-          <div class="garage-grid" id="garage-motor-list">
+          <h3>Showroom & Garasi Kendaraan</h3>
+          <p class="hint">Beli basic motor baru atau pilih motor yang sudah disetting di garasi kamu.</p>
+          <div class="garage-grid" id="showroom-motor-list">
             <!-- Rendered by JS -->
           </div>
         </div>
       </div>
     </section>
 
-    <!-- RIGHT PANEL: WORKSHOP & MODIFICATION -->
+    <!-- RIGHT PANEL: WORKSHOP & 15+ OPTIONS PER CATEGORY -->
     <section class="workshop-panel">
       <nav class="ws-tabs" id="ws-tabs">
-        <button class="ws-tab active" data-tab="tab-engine">1. Basis & Mesin</button>
+        <button class="ws-tab active" data-tab="tab-engine">1. Basis & Bore</button>
         <button class="ws-tab" data-tab="tab-head">2. Head & Klep</button>
-        <button class="ws-tab" data-tab="tab-carb">3. Karbu / Injeksi</button>
+        <button class="ws-tab" data-tab="tab-carb">3. Karbu & Injeksi</button>
         <button class="ws-tab" data-tab="tab-ecu">4. ECU & Remap</button>
-        <button class="ws-tab" data-tab="tab-parts">5. Knalpot & Kaki</button>
-        <button class="ws-tab" data-tab="tab-kasir">6. Kasir & Part</button>
+        <button class="ws-tab" data-tab="tab-parts">5. Knalpot & Ban</button>
+        <button class="ws-tab" data-tab="tab-kasir">6. Rak & Gudang</button>
       </nav>
 
       <div class="mech-audit" id="mech-audit">
-        <div class="audit-title">MEKANIK CHIEF AHLI:</div>
-        <ul id="audit-list"><li class="ok">✓ Motor siap ditala.</li></ul>
+        <div class="audit-title">DIAGNOSA KEPALA MEKANIK:</div>
+        <ul id="audit-list"><li class="ok">✓ Mesin dalam kondisi prima.</li></ul>
       </div>
 
-      <!-- TAB 1: BASIS MOTOR & BORE STROKE -->
+      <!-- TAB 1: BASIS MOTOR & BORE-UP EKSTREM -->
       <div class="ws-content active" id="tab-engine">
         <div class="card">
-          <h3>Pilih Basis Motor & Garasi <span class="price-tag" id="price-motor">Rp 0</span></h3>
+          <h3>Pilih Basic Motor (15+ Opsi)</h3>
           <div class="form-row">
-            <label>Ganti Motor Aktif</label>
+            <label>Basis Mesin Aktif</label>
             <select id="cfg-bike">
-              <option value="beat">Honda Beat Fi 110cc (Matic)</option>
-              <option value="mio">Yamaha Mio M3 125cc (Matic)</option>
-              <option value="nmax">Yamaha NMax 155cc VVA (Matic)</option>
-              <option value="bebek130">Bebek 130cc Tu (Jupiter)</option>
-              <option value="satria" selected>Suzuki Satria FU 150 DOHC</option>
-              <option value="gsx">Suzuki GSX-R150</option>
-              <option value="r15">Yamaha R15 V4 VVA</option>
-              <option value="herex">GL Herex Tiger SOHC</option>
-              <option value="ninja2t">Kawasaki Ninja 150 RR 2T</option>
-              <option value="ffa">Monster Open FFA 500cc</option>
+              <!-- Rendered by JS -->
             </select>
           </div>
           <div class="form-row">
-            <label>Model Rangka & Body</label>
+            <label>Rangka / Sasis Kompetisi</label>
             <select id="cfg-body">
               <option value="std">Standar Pabrik</option>
-              <option value="carbon">Carbon Fiber Fairing (-8kg)</option>
+              <option value="carbon">Carbon Fiber Full Fairing (-8kg)</option>
               <option value="trondol" selected>Trondol Drag Style (-15kg)</option>
               <option value="rebah">Full Rangka Rebah Super Light (-24kg)</option>
             </select>
@@ -194,164 +184,129 @@
         </div>
 
         <div class="card">
-          <h3>Bore-Up & Stroke-Up Komponen</h3>
+          <h3>Bore-Up & Stroke-Up (Batas Aman vs Ekstrem)</h3>
           <div class="form-row">
-            <label>Piston / Bore Size: <b id="lbl-bore">62.0 mm</b></label>
-            <input type="range" id="cfg-bore" min="50" max="85" step="0.5" value="62.0">
+            <label>Diameter Piston / Bore (Max 100mm): <b id="lbl-bore">50.0 mm</b></label>
+            <input type="range" id="cfg-bore" min="45" max="100" step="0.5" value="50.0">
           </div>
           <div class="form-row">
-            <label>Langkah / Stroke: <b id="lbl-stroke">48.8 mm</b></label>
-            <input type="range" id="cfg-stroke" min="38" max="80" step="0.5" value="48.8">
+            <label>Langkah / Stroke Up: <b id="lbl-stroke">55.1 mm</b></label>
+            <input type="range" id="cfg-stroke" min="38" max="90" step="0.5" value="55.1">
           </div>
           <div class="calc-grid">
-            <div class="calc-item"><span>Kapasitas</span><b id="calc-cc">147.3 cc</b></div>
-            <div class="calc-item"><span>Kompresi</span><b id="calc-cr">11.5 : 1</b></div>
-            <div class="calc-item"><span>Bobot</span><b id="calc-weight">95 kg</b></div>
-            <div class="calc-item"><span>Risiko</span><b id="calc-risk" style="color:var(--green);">Aman</b></div>
+            <div class="calc-item"><span>Kapasitas</span><b id="calc-cc">108 cc</b></div>
+            <div class="calc-item"><span>Kompresi</span><b id="calc-cr">10.5 : 1</b></div>
+            <div class="calc-item"><span>Risiko Jebol</span><b id="calc-risk" style="color:var(--green);">0% (Aman)</b></div>
+            <div class="calc-item"><span>Bobot</span><b id="calc-weight">89 kg</b></div>
           </div>
         </div>
       </div>
 
-      <!-- TAB 2: HEAD & KLEP -->
+      <!-- TAB 2: HEAD & KLEP (15+ Opsi Lengkap) -->
       <div class="ws-content" id="tab-head">
         <div class="card">
-          <h3>Cylinder Head, Klep & Noken As</h3>
+          <h3>Porting, Klep & Noken As (15+ Varian)</h3>
           <div class="form-row">
-            <label>Porting CNC & Klep Racing</label>
+            <label>Spesifikasi Head & Klep (In/Ex)</label>
             <select id="cfg-valve">
-              <option value="0">Standar Pabrik</option>
-              <option value="1" selected>Porting CNC Flow + Big Valve Semi Racing</option>
-              <option value="2">Extreme Titanium Big Valve In/Ex (Anti Floating)</option>
-              <option value="3">Custom Porting Polish Aliran Ekstrem (Aliran Bebas)</option>
+              <!-- 15+ Options via JS -->
             </select>
           </div>
           <div class="form-row">
-            <label>Durasi Noken As (Camshaft)</label>
+            <label>Noken As / Camshaft Custom</label>
             <select id="cfg-cam">
-              <option value="235">Harian 235° (Bawah Padat)</option>
-              <option value="268" selected>Semi Kompetisi 268° (Mid-High)</option>
-              <option value="295">Open Drag Race 295° (Atas Ganas)</option>
-              <option value="320">Free For All (FFA) Monster Lift Tinggi</option>
+              <!-- 15+ Options via JS -->
             </select>
           </div>
           <div class="form-row">
             <label>Per Klep & Retainer</label>
             <select id="cfg-spring">
-              <option value="std">Standar Pabrik</option>
-              <option value="swedia" selected>Per Klep Jepang Swedia (Anti Floating 16.000 RPM)</option>
+              <!-- 15+ Options via JS -->
             </select>
           </div>
         </div>
       </div>
 
-      <!-- TAB 3: KARBU / INJEKSI & SPUYER -->
+      <!-- TAB 3: KARBU, INJEKTOR & SPUYER (15+ Opsi) -->
       <div class="ws-content" id="tab-carb">
         <div class="card">
-          <h3>Sistem Bahan Bakar & Spuyer (AFR)</h3>
+          <h3>Suplai Bahan Bakar & Spuyer (15+ Opsi)</h3>
           <div class="form-row">
-            <label>Jenis Suplai Bahan Bakar</label>
-            <select id="cfg-fuel-sys">
-              <option value="carb" selected>Karburator Racing</option>
-              <option value="fi">Injeksi EFI + Injector High Flow</option>
+            <label>Varian Karburator / Throttle Body / Injektor</label>
+            <select id="cfg-carb">
+              <!-- 15+ Options via JS -->
             </select>
           </div>
           <div class="form-row">
-            <label>Bahan Bakar Utama</label>
+            <label>Jenis Bahan Bakar Oktan</label>
             <select id="cfg-fuel">
               <option value="pertalite">Pertalite RON 90</option>
+              <option value="pertamax">Pertamax RON 92</option>
               <option value="turbo" selected>Pertamax Turbo RON 98</option>
               <option value="bensol">Bensol Avgas 100LL</option>
-              <option value="methanol">Methanol Racing VP M1</option>
+              <option value="methanol">Methanol VP M1 Pure</option>
             </select>
           </div>
           <div class="form-row">
-            <label>Ukuran Karbu / Throttle Body</label>
-            <select id="cfg-carb-size">
-              <option value="28">PE 28mm / TB 32mm</option>
-              <option value="34" selected>PWK 34mm / TB 38mm</option>
-              <option value="42">PWK Airstrike 42mm / TB 46mm</option>
-              <option value="48">Flat Slide Megabore 48mm / TB 52mm</option>
-            </select>
+            <label>Main Jet Spuyer: <b id="lbl-mj">110</b></label>
+            <input type="range" id="cfg-mj" min="80" max="320" step="2" value="110">
           </div>
           <div class="form-row">
-            <label>Main Jet Spuyer (Putaran Atas): <b id="lbl-mj">125</b></label>
-            <input type="range" id="cfg-mj" min="90" max="260" step="2" value="125">
-          </div>
-          <div class="form-row">
-            <label>Pilot Jet Spuyer (Putaran Bawah): <b id="lbl-pj">38</b></label>
-            <input type="range" id="cfg-pj" min="30" max="75" step="1" value="38">
+            <label>Pilot Jet Spuyer: <b id="lbl-pj">35</b></label>
+            <input type="range" id="cfg-pj" min="25" max="80" step="1" value="35">
           </div>
         </div>
       </div>
 
-      <!-- TAB 4: ECU & REMAP TABEL PENGAPIAN -->
+      <!-- TAB 4: JUKEN ECU REMAP GRAFIK -->
       <div class="ws-content" id="tab-ecu">
         <div class="card">
-          <h3>Modul ECU & Remap Tabel Pengapian (Advanced)</h3>
+          <h3>Juken ECU & Remap Tabel Pengapian (Grafik Titik per Titik)</h3>
           <div class="form-row">
-            <label>Tipe ECU Programmable</label>
+            <label>Pilih Unit ECU / CDI</label>
             <select id="cfg-ecu">
-              <option value="std">Standar Pabrik (Remap Biasa)</option>
-              <option value="tuneboost">TuneBoss Standar (Remap Limit)</option>
-              <option value="brt">BRT Juken 5++ Dual Band</option>
-              <option value="aracer" selected>Aracer RC Super2 (Full Table Map)</option>
+              <!-- 15+ Options via JS -->
             </select>
           </div>
           <div class="form-row">
-            <label>Remap Tabel Pengapian Titik per Titik (Derajat BTDC)</label>
+            <label>Kurva Timing Pengapian (Derajat BTDC per RPM)</label>
             <div class="map-table-grid" id="ecu-map-grid">
               <!-- Rendered by JS -->
             </div>
-            <p class="hint" style="margin-top:4px;">Koreksi derajat pengapian di setiap rentang RPM agar mesin tidak ngelitik (*detonation*).</p>
+            <p class="hint">Geser nilai timing di tiap RPM agar tenaga tidak kedodoran atau ngelitik.</p>
           </div>
         </div>
       </div>
 
-      <!-- TAB 5: KNALPOT, VELG & BAN -->
+      <!-- TAB 5: KNALPOT, VELG & BAN (15+ Opsi) -->
       <div class="ws-content" id="tab-parts">
         <div class="card">
-          <h3>Knalpot (Suara & Karakter Berbeda)</h3>
+          <h3>Knalpot Racing & Kaki-Kaki (15+ Opsi)</h3>
           <div class="form-row">
-            <label>Pilih Knalpot Racing</label>
+            <label>Varian Knalpot (Suara & Karakter)</label>
             <select id="cfg-exhaust">
-              <option value="std">Standar Pabrik (Senyap)</option>
-              <option value="freeflow" selected>Freeflow Stainless (Ngebas Padat)</option>
-              <option value="kolong">Kolong Cacing 2T / Bebek (Ngelking Nyaring)</option>
-              <option value="megaphone">Megaphone Open Drag (Gahar Melengking)</option>
-              <option value="titanium">Full Titanium Pro Series (Suara Mewah Tenaga Padat)</option>
-            </select>
-          </div>
-        </div>
-        <div class="card">
-          <h3>Velg & Ban Belakang</h3>
-          <div class="form-row">
-            <label>Model Velg</label>
-            <select id="cfg-velg">
-              <option value="std">Standar Cast Wheel Berat</option>
-              <option value="rossi" selected>Velg Jari-Jari Aluminium Super Ringan (Rossi/TDR)</option>
-              <option value="carbon">Velg Carbon Forged Marchesini</option>
+              <!-- 15+ Options via JS -->
             </select>
           </div>
           <div class="form-row">
-            <label>Kompon Ban & Tekanan</label>
+            <label>Varian Velg & Ban Slick</label>
             <select id="cfg-tire">
-              <option value="street">Ban Harian Standar (Licin)</option>
-              <option value="soft" selected>Soft Compound Drag Slick (VeeRubber/IRC)</option>
+              <!-- 15+ Options via JS -->
             </select>
           </div>
         </div>
       </div>
 
-      <!-- TAB 6: KASIR & INVENTARIS PART (TIDAK BELI ULANG) -->
+      <!-- TAB 6: GUDANG & RAK PART (TIDAK BELI ULANG) -->
       <div class="ws-content" id="tab-kasir">
         <div class="card">
-          <h3>Inventaris & Kasir Bengkel</h3>
-          <p class="hint">Barang yang sudah dibeli tersimpan permanen di bengkel. Kamu bisa ganti-ganti part tanpa keluar biaya lagi!</p>
+          <h3>Rak Suku Cadang & Gudang Saya</h3>
+          <p class="hint">Semua part yang pernah dibeli tersimpan permanen di bengkel. Ganti part kapanpun tanpa biaya tambahan!</p>
           <div class="calc-grid" style="margin-bottom:10px;">
-            <div class="calc-item"><span>Total Harga Modif Baru</span><b id="calc-total-bill" style="color:var(--yellow);">Rp 0</b></div>
-            <div class="calc-item"><span>Status Pembelian</span><b style="color:var(--green);">Tersedia di Rak</b></div>
+            <div class="calc-item"><span>Total Harga Rakit</span><b id="calc-total-bill" style="color:var(--yellow);">Rp 0</b></div>
+            <div class="calc-item"><span>Status Part</span><b style="color:var(--green);">Tersedia di Gudang</b></div>
           </div>
-          <button id="btn-apply-parts" class="btn-primary" style="width:100%; padding:12px;">🛠️ PASANG / SIMPAN SETINGAN MOTOR</button>
+          <button id="btn-apply-parts" class="btn-primary" style="width:100%; padding:12px;">🛠️ PASANG & SIMPAN SETINGAN</button>
         </div>
       </div>
     </section>
