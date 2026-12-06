@@ -1,50 +1,63 @@
 // =========================================================================
-// DATABASE 15+ MOTOR & 15+ OPSI SPAREPART
+// DATABASE 15+ MOTOR INDONESIA & BRAND SPAREPART
 // =========================================================================
 const bikeDatabase = {
-    beat:    { name: "Honda Beat Fi 110", stockBore: 50.0, maxSweetBore: 54.5, stockStroke: 55.1, baseWeight: 89, is2S: false, isMatic: true, price: 0, unlocked: true },
-    satria:  { name: "Suzuki Satria FU 150", stockBore: 62.0, maxSweetBore: 68.0, stockStroke: 48.8, baseWeight: 105, is2S: false, isMatic: false, price: 0, unlocked: true },
-    mio:     { name: "Yamaha Mio M3 125", stockBore: 52.4, maxSweetBore: 58.5, stockStroke: 57.9, baseWeight: 88, is2S: false, isMatic: true, price: 12000000, unlocked: false },
-    scoopy:  { name: "Honda Scoopy Prestige", stockBore: 50.0, maxSweetBore: 56.0, stockStroke: 55.1, baseWeight: 92, is2S: false, isMatic: true, price: 14000000, unlocked: false },
-    nmax:    { name: "Yamaha NMax 155 VVA", stockBore: 58.0, maxSweetBore: 63.0, stockStroke: 58.7, baseWeight: 127, is2S: false, isMatic: true, price: 28000000, unlocked: false },
-    pcx:     { name: "Honda PCX 160", stockBore: 60.0, maxSweetBore: 65.0, stockStroke: 55.5, baseWeight: 130, is2S: false, isMatic: true, price: 31000000, unlocked: false },
-    bebek130:{ name: "Bebek 130cc Tune Up", stockBore: 51.0, maxSweetBore: 57.0, stockStroke: 63.1, baseWeight: 92, is2S: false, isMatic: false, price: 9500000, unlocked: false },
-    jupiter: { name: "Yamaha Jupiter Z 115", stockBore: 51.0, maxSweetBore: 55.2, stockStroke: 54.0, baseWeight: 94, is2S: false, isMatic: false, price: 8500000, unlocked: false },
-    gsx:     { name: "Suzuki GSX-R150", stockBore: 62.0, maxSweetBore: 68.0, stockStroke: 48.8, baseWeight: 131, is2S: false, isMatic: false, price: 24000000, unlocked: false },
-    r15:     { name: "Yamaha R15 V4 VVA", stockBore: 58.0, maxSweetBore: 64.0, stockStroke: 58.7, baseWeight: 142, is2S: false, isMatic: false, price: 34000000, unlocked: false },
-    cbr:     { name: "Honda CBR250RR 2Cyl", stockBore: 62.0, maxSweetBore: 65.0, stockStroke: 41.4, baseWeight: 168, is2S: false, isMatic: false, price: 55000000, unlocked: false },
-    herex:   { name: "GL Herex Tiger SOHC", stockBore: 63.5, maxSweetBore: 76.0, stockStroke: 62.2, baseWeight: 112, is2S: false, isMatic: false, price: 16000000, unlocked: false },
-    rxking:  { name: "Yamaha RX-King 135", stockBore: 58.0, maxSweetBore: 65.0, stockStroke: 50.0, baseWeight: 101, is2S: true, isMatic: false, price: 18000000, unlocked: false },
-    ninja2t: { name: "Kawasaki Ninja 150 RR", stockBore: 59.0, maxSweetBore: 66.0, stockStroke: 54.4, baseWeight: 134, is2S: true, isMatic: false, price: 32000000, unlocked: false },
-    ffa:     { name: "Monster Open FFA 500cc", stockBore: 75.0, maxSweetBore: 92.0, stockStroke: 65.0, baseWeight: 95, is2S: false, isMatic: false, price: 75000000, unlocked: false }
+    beat:    { name: "Honda Beat Fi 110", stockBore: 50.0, maxSweetBore: 54.5, stockStroke: 55.1, baseWeight: 89, type: 'matic', price: 0, unlocked: true },
+    mio:     { name: "Yamaha Mio M3 125", stockBore: 52.4, maxSweetBore: 58.5, stockStroke: 57.9, baseWeight: 88, type: 'matic', price: 12000000, unlocked: false },
+    scoopy:  { name: "Honda Scoopy Prestige", stockBore: 50.0, maxSweetBore: 56.0, stockStroke: 55.1, baseWeight: 92, type: 'matic', price: 14000000, unlocked: false },
+    nmax:    { name: "Yamaha NMax 155 VVA", stockBore: 58.0, maxSweetBore: 63.0, stockStroke: 58.7, baseWeight: 127, type: 'matic', price: 28000000, unlocked: false },
+    pcx:     { name: "Honda PCX 160", stockBore: 60.0, maxSweetBore: 65.0, stockStroke: 55.5, baseWeight: 130, type: 'matic', price: 31000000, unlocked: false },
+    aerox:   { name: "Yamaha Aerox 155 Connected", stockBore: 58.0, maxSweetBore: 64.0, stockStroke: 58.7, baseWeight: 125, type: 'matic', price: 29000000, unlocked: false },
+    
+    satria:  { name: "Suzuki Satria FU 150 DOHC", stockBore: 62.0, maxSweetBore: 68.0, stockStroke: 48.8, baseWeight: 105, type: 'kopling', price: 0, unlocked: true },
+    bebek130:{ name: "Bebek 130cc Tune Up (Jupiter)", stockBore: 51.0, maxSweetBore: 57.0, stockStroke: 63.1, baseWeight: 92, type: 'kopling', price: 9500000, unlocked: false },
+    jupiter: { name: "Yamaha Jupiter Z 115", stockBore: 51.0, maxSweetBore: 55.2, stockStroke: 54.0, baseWeight: 94, type: 'kopling', price: 8500000, unlocked: false },
+    gsx:     { name: "Suzuki GSX-R150", stockBore: 62.0, maxSweetBore: 68.0, stockStroke: 48.8, baseWeight: 131, type: 'kopling', price: 24000000, unlocked: false },
+    r15:     { name: "Yamaha R15 V4 VVA", stockBore: 58.0, maxSweetBore: 64.0, stockStroke: 58.7, baseWeight: 142, type: 'kopling', price: 34000000, unlocked: false },
+    herex:   { name: "GL Herex Tiger SOHC", stockBore: 63.5, maxSweetBore: 76.0, stockStroke: 62.2, baseWeight: 112, type: 'kopling', price: 16000000, unlocked: false },
+    cbr:     { name: "Honda CBR250RR 2Cyl", stockBore: 62.0, maxSweetBore: 65.0, stockStroke: 41.4, baseWeight: 168, type: 'kopling', price: 55000000, unlocked: false },
+    
+    rxking:  { name: "Yamaha RX-King 135 (2T)", stockBore: 58.0, maxSweetBore: 65.0, stockStroke: 50.0, baseWeight: 101, type: '2tak', price: 18000000, unlocked: false },
+    ninja2t: { name: "Kawasaki Ninja 150 RR (2T)", stockBore: 59.0, maxSweetBore: 66.0, stockStroke: 54.4, baseWeight: 134, type: '2tak', price: 32000000, unlocked: false },
+    fizr:    { name: "Yamaha F1ZR Caltex (2T)", stockBore: 52.0, maxSweetBore: 57.5, stockStroke: 45.6, baseWeight: 95, type: '2tak', price: 13000000, unlocked: false },
+    ffa:     { name: "Monster Open FFA 500cc", stockBore: 75.0, maxSweetBore: 92.0, stockStroke: 65.0, baseWeight: 95, type: 'kopling', price: 75000000, unlocked: false }
 };
 
 const partOptions = {
     valves: Array.from({length: 15}, (_, i) => ({
-        id: i, name: i === 0 ? "Standar Pabrik" : `Varian Klep Pro #${i} (${21+i}mm)`, flow: 1.0 + i*0.08, price: i*350000
+        id: i, name: i === 0 ? "Standar Pabrik" : `BRT / Uma Racing Valve Pro #${i} (${21+i}mm)`, flow: 1.0 + i*0.07, price: i*350000
     })),
     cams: Array.from({length: 15}, (_, i) => ({
-        id: i, name: i === 0 ? "Standar Pabrik" : `Noken As Racing Custom #${i} (${230+i*10}°ഗത)`, lift: 5.0 + i*0.8, price: i*280000
+        id: i, name: i === 0 ? "Standar Pabrik" : `Kawahara / TDR Custom Camshaft #${i} (${230+i*10} deg)`, lift: 5.0 + i*0.75, price: i*280000
     })),
     springs: Array.from({length: 15}, (_, i) => ({
-        id: i, name: i === 0 ? "Per Klep Standar" : `Per Klep Swedia / Jepang #${i}`, maxRpm: 10000 + i*1200, price: i*220000
+        id: i, name: i === 0 ? "Per Klep Standar" : `Swedia / BRT Heavy Duty Spring #${i}`, maxRpm: 10000 + i*1200, price: i*220000
     })),
     carbs: Array.from({length: 15}, (_, i) => ({
-        id: i, name: i === 0 ? "Standar Pabrik" : `Karbu / TB Racing #${i} (${24+i*2}mm)`, size: 22 + i*2, price: i*380000
+        id: i, name: i === 0 ? "Standar Pabrik" : `Keihin / Uma Racing PWK / TB #${i} (${24+i*2}mm)`, size: 22 + i*2, price: i*380000
     })),
     ecus: Array.from({length: 15}, (_, i) => ({
-        id: i, name: i === 0 ? "Standar Remap Biasa" : `BRT Juken 5++ / Aracer Series #${i}`, maxRpm: 11000 + i*1400, price: i*500000
+        id: i, name: i === 0 ? "Standar Remap Biasa" : `BRT Juken 5++ / Aracer Super #${i}`, maxRpm: 11000 + i*1400, price: i*500000
     })),
     exhausts: Array.from({length: 15}, (_, i) => ({
-        id: i, name: i === 0 ? "Standar Pabrik" : `Knalpot Racing Freeflow / Kolong #${i}`, boost: 1.0 + i*0.05, price: i*300000
+        id: i, name: i === 0 ? "Standar Pabrik" : `CLD / R9 / Yoshimura Racing Exhaust #${i}`, boost: 1.0 + i*0.045, price: i*300000
     })),
     tires: Array.from({length: 15}, (_, i) => ({
-        id: i, name: i === 0 ? "Ban Harian Standar" : `Drag Slick Soft Compound #${i}`, grip: 0.85 + i*0.12, price: i*250000
+        id: i, name: i === 0 ? "Ban Harian Standar" : `Vee Rubber / IRC Fasti Soft Slick #${i}`, grip: 0.85 + i*0.11, price: i*250000
+    })),
+    rollers: Array.from({length: 10}, (_, i) => ({
+        id: i, name: i === 0 ? "Roller Standar (14g)" : `TDR / KTC Racing Roller Piringan (${9 + i}g)`, weight: 14 - i*0.5, price: i*150000
+    })),
+    cvasprings: Array.from({length: 10}, (_, i) => ({
+        id: i, name: i === 0 ? "Per CVT Standar (1000 RPM)" : `Mato / TDR Per CVT Racing (${1000 + i*250} RPM)`, stiffness: 1000 + i*250, price: i*180000
+    })),
+    membrans: Array.from({length: 10}, (_, i) => ({
+        id: i, name: i === 0 ? "Membran Standar Lidah Besi" : `V-Force 4 Carbon Reed Valve #${i}`, flow: 1.0 + i*0.1, price: i*450000
     }))
 };
 
 let state = {
-    money: 15000000,
+    money: 20000000,
     activeBike: 'beat',
     garage: {},
     bestETs: { "201": 0, "402": 0, "500": 0, "1200": 0 }
@@ -56,16 +69,18 @@ function getDefaultBikeState(bikeKey) {
         key: bikeKey,
         body: 'trondol', bore: b.stockBore, stroke: b.stockStroke, gasket: 0.5,
         valveId: 0, camId: 0, springId: 0, carbId: 0, ecuId: 0, exhaustId: 0, tireId: 0,
+        rollerId: 0, cvaId: 0, membranId: 0,
         fuel: 'turbo', mj: 110, pj: 35,
         fuelCorr: 0, injScale: 1.0, targetAfr: 12.8,
         timingMap: [28, 30, 32, 30, 26],
         features: { launch: true, tc: true, pit: true, backfire: true, qs: true, dual: true, auto: true, shift: true, overheat: true, knock: true, idle: true, vva: true, tps: true, logger: true },
-        unlocked: b.unlocked
+        unlocked: b.unlocked,
+        blown: false
     };
 }
 
 function loadGame() {
-    const saved = localStorage.getItem('herex_juken_studio_v4');
+    const saved = localStorage.getItem('herex_juken_studio_v5');
     if (saved) {
         try {
             const parsed = JSON.parse(saved);
@@ -84,7 +99,7 @@ function loadGame() {
 }
 
 function saveGame() {
-    localStorage.setItem('herex_juken_studio_v4', JSON.stringify(state));
+    localStorage.setItem('herex_juken_studio_v5', JSON.stringify(state));
     updateHUD();
 }
 
@@ -95,6 +110,7 @@ function getActiveConfig() {
 function populateDropdowns() {
     function fill(id, arr) {
         let el = document.getElementById(id);
+        if(!el) return;
         el.innerHTML = '';
         arr.forEach(p => {
             let opt = document.createElement('option');
@@ -110,20 +126,26 @@ function populateDropdowns() {
     fill('cfg-ecu', partOptions.ecus);
     fill('cfg-exhaust', partOptions.exhausts);
     fill('cfg-tire', partOptions.tires);
+    fill('cfg-roller', partOptions.rollers);
+    fill('cfg-cvaspring', partOptions.cvasprings);
+    fill('cfg-membran', partOptions.membrans);
 
     let bikeSel = document.getElementById('cfg-bike');
-    bikeSel.innerHTML = '';
-    Object.keys(bikeDatabase).forEach(k => {
-        let b = bikeDatabase[k];
-        let opt = document.createElement('option');
-        opt.value = k;
-        opt.textContent = `${b.name} ${b.unlocked ? '(Dimiliki)' : '(Beli: Rp ' + b.price.toLocaleString('id-ID') + ')'}`;
-        bikeSel.appendChild(opt);
-    });
+    if(bikeSel) {
+        bikeSel.innerHTML = '';
+        Object.keys(bikeDatabase).forEach(k => {
+            let b = bikeDatabase[k];
+            let opt = document.createElement('option');
+            opt.value = k;
+            opt.textContent = `${b.name} ${b.unlocked ? '(Dimiliki)' : '(Beli: Rp ' + b.price.toLocaleString('id-ID') + ')'}`;
+            bikeSel.appendChild(opt);
+        });
+    }
 }
 
 function buildEcuGrid() {
     const grid = document.getElementById('ecu-map-grid');
+    if(!grid) return;
     grid.innerHTML = '';
     let cfg = getActiveConfig();
     let rpmLabels = ['4000 RPM', '7000 RPM', '10000 RPM', '13000 RPM', '16000 RPM'];
@@ -149,6 +171,7 @@ function updateSliderLimits() {
     let bInfo = bikeDatabase[cfg.key];
     let bSlider = document.getElementById('cfg-bore');
     let sSlider = document.getElementById('cfg-stroke');
+    if(!bSlider || !sSlider) return;
 
     bSlider.min = bInfo.stockBore - 2;
     bSlider.max = 100;
@@ -158,6 +181,8 @@ function updateSliderLimits() {
 
 function syncUIFromActiveBike() {
     let cfg = getActiveConfig();
+    let bInfo = bikeDatabase[cfg.key];
+
     document.getElementById('cfg-bike').value = cfg.key;
     document.getElementById('cfg-body').value = cfg.body;
     document.getElementById('cfg-valve').value = cfg.valveId;
@@ -170,6 +195,19 @@ function syncUIFromActiveBike() {
     document.getElementById('cfg-fuel').value = cfg.fuel;
     document.getElementById('cfg-mj').value = cfg.mj;
     document.getElementById('cfg-pj').value = cfg.pj;
+
+    let maticBox = document.getElementById('box-matic-cvs');
+    let takBox = document.getElementById('box-2tak-parts');
+    if(maticBox) maticBox.style.display = (bInfo.type === 'matic') ? 'block' : 'none';
+    if(takBox) takBox.style.display = (bInfo.type === '2tak') ? 'block' : 'none';
+
+    if(bInfo.type === 'matic') {
+        document.getElementById('cfg-roller').value = cfg.rollerId;
+        document.getElementById('cfg-cvaspring').value = cfg.cvaId;
+    }
+    if(bInfo.type === '2tak') {
+        document.getElementById('cfg-membran').value = cfg.membranId;
+    }
 
     document.getElementById('cfg-fuel-corr').value = cfg.fuelCorr;
     document.getElementById('lbl-fuel-corr').innerText = cfg.fuelCorr + '%';
@@ -192,14 +230,12 @@ function syncUIFromActiveBike() {
     buildEcuGrid();
     recalculateEngine();
     renderShowroom();
+    updateAIAssistant();
 }
 
-// =========================================================================
-// KALKULASI FISIKA & RISIKO JEBOL
-// =========================================================================
 let engineData = {
     cc: 108, cr: 10.5, weight: 89, hp: 14.0, tq: 11.0,
-    maxRpm: 10500, afr: 12.8, knockRisk: 0, blowRisk: 0, is2S: false, isMatic: true
+    maxRpm: 10500, afr: 12.8, knockRisk: 0, blowRisk: 0, type: 'matic'
 };
 
 function recalculateEngine() {
@@ -220,6 +256,14 @@ function recalculateEngine() {
     cfg.mj = parseInt(document.getElementById('cfg-mj').value);
     cfg.pj = parseInt(document.getElementById('cfg-pj').value);
 
+    if(bInfo.type === 'matic') {
+        cfg.rollerId = parseInt(document.getElementById('cfg-roller').value);
+        cfg.cvaId = parseInt(document.getElementById('cfg-cvaspring').value);
+    }
+    if(bInfo.type === '2tak') {
+        cfg.membranId = parseInt(document.getElementById('cfg-membran').value);
+    }
+
     document.getElementById('lbl-bore').innerText = cfg.bore.toFixed(1) + ' mm';
     document.getElementById('lbl-stroke').innerText = cfg.stroke.toFixed(1) + ' mm';
 
@@ -229,13 +273,13 @@ function recalculateEngine() {
     if (cfg.body === 'trondol') weight -= 15;
     if (cfg.body === 'rebah') weight -= 24;
 
-    let baseCR = bInfo.is2S ? 7.0 : 10.2;
-    let cr = baseCR + (cfg.bore - bInfo.stockBore) * 0.09;
-    cr = Math.max(6.5, Math.min(17.0, cr));
+    let baseCR = bInfo.type === '2tak' ? 7.2 : 10.2;
+    let cr = baseCR + (cfg.bore - bInfo.stockBore) * 0.08;
+    cr = Math.max(6.5, Math.min(17.5, cr));
 
     let sweetSpot = bInfo.maxSweetBore || (bInfo.stockBore + 5);
     let overBoreDelta = Math.max(0, cfg.bore - sweetSpot);
-    let blowRisk = Math.round(overBoreDelta * 25);
+    let blowRisk = Math.round(overBoreDelta * 28);
 
     let valveObj = partOptions.valves[cfg.valveId];
     let camObj = partOptions.cams[cfg.camId];
@@ -248,31 +292,31 @@ function recalculateEngine() {
     let afr = (12.8 * (idealMJ / cfg.mj)) * (1 - cfg.fuelCorr / 100);
     if (cfg.fuel === 'methanol') afr *= 0.55;
 
-    let maxSafeCR = { pertalite: 10.5, pertamax: 11.5, turbo: 12.8, bensol: 14.5, methanol: 16.5 }[cfg.fuel];
+    let maxSafeCR = { pertalite: 10.5, pertamax: 11.5, turbo: 12.8, bensol: 14.5, methanol: 17.0 }[cfg.fuel];
     let knockRisk = 0;
-    if (cr > maxSafeCR) knockRisk += (cr - maxSafeCR) * 25;
+    if (cr > maxSafeCR) knockRisk += (cr - maxSafeCR) * 28;
     let avgTiming = cfg.timingMap.reduce((a,b)=>a+b,0) / cfg.timingMap.length;
-    if (avgTiming > 34) knockRisk += (avgTiming - 34) * 6;
-    if (Math.abs(afr - cfg.targetAfr) > 1.2) knockRisk += 18;
+    if (avgTiming > 34) knockRisk += (avgTiming - 34) * 7;
+    if (Math.abs(afr - cfg.targetAfr) > 1.2) knockRisk += 20;
     knockRisk = Math.min(100, Math.max(0, Math.round(knockRisk)));
-    blowRisk = Math.min(100, blowRisk + Math.round(knockRisk * 0.6));
+    blowRisk = Math.min(100, blowRisk + Math.round(knockRisk * 0.65));
 
-    let hpMult = bInfo.is2S ? 0.22 : 0.13;
-    let hp = cc * hpMult * valveObj.flow + (camObj.lift * 0.85) + (carbObj.size * 0.22);
-    hp *= (1 + (cr - 10) * 0.022);
+    let hpMult = bInfo.type === '2tak' ? 0.28 : (bInfo.type === 'matic' ? 0.12 : 0.15);
+    let hp = cc * hpMult * (bInfo.type === '2tak' ? (1 + cfg.membranId*0.08) : valveObj.flow) + (camObj.lift * 0.8) + (carbObj.size * 0.2);
+    hp *= (1 + (cr - 10) * 0.02);
 
-    const fuelBoost = { pertalite: 0.94, pertamax: 0.98, turbo: 1.05, bensol: 1.14, methanol: 1.28 };
+    const fuelBoost = { pertalite: 0.93, pertamax: 0.98, turbo: 1.05, bensol: 1.15, methanol: 1.30 };
     hp *= fuelBoost[cfg.fuel];
     hp *= exhObj.boost;
     if (cfg.features.tc) hp *= 1.03;
-    if (knockRisk > 35) hp *= 0.72;
+    if (knockRisk > 30) hp *= 0.70;
 
     let maxRpm = Math.min(ecuObj.maxRpm, partOptions.springs[cfg.springId].maxRpm);
     let tq = (hp * 7127) / (maxRpm * 0.82);
 
     engineData = {
         cc, cr, weight, hp, tq, maxRpm, afr, knockRisk,
-        blowRisk, is2S: bInfo.is2S, isMatic: bInfo.isMatic, grip: tireObj.grip
+        blowRisk, type: bInfo.type, grip: tireObj.grip
     };
 
     document.getElementById('calc-cc').innerText = cc.toFixed(1) + ' cc';
@@ -280,19 +324,70 @@ function recalculateEngine() {
     document.getElementById('calc-weight').innerText = weight + ' kg';
     
     let riskEl = document.getElementById('calc-risk');
-    if (blowRisk > 50) { riskEl.innerText = "EKSTREM (Rawan Jebol)"; riskEl.style.color = "var(--red)"; }
-    else if (blowRisk > 20) { riskEl.innerText = "Waspada Overheat"; riskEl.style.color = "var(--yellow)"; }
-    else { riskEl.innerText = "Aman / Normal"; riskEl.style.color = "var(--green)"; }
+    if (cfg.blown) {
+        riskEl.innerText = "MESIN JEBOL (Butuh Ganti Mesin)"; riskEl.style.color = "var(--red)";
+    } else if (blowRisk > 45) {
+        riskEl.innerText = "EKSTREM (Rawan Piston Pecah)"; riskEl.style.color = "var(--red)";
+    } else if (blowRisk > 18) {
+        riskEl.innerText = "Waspada Overheat"; riskEl.style.color = "var(--yellow)";
+    } else {
+        riskEl.innerText = "Aman Sentosa"; riskEl.style.color = "var(--green)";
+    }
 
-    document.getElementById('ui-active-motor').innerText = bikeDatabase[cfg.key].name;
+    document.getElementById('ui-active-motor').innerText = bInfo.name;
     updateHUD();
+    updateAIAssistant();
+}
+
+function updateAIAssistant() {
+    const aiList = document.getElementById('audit-list');
+    if(!aiList) return;
+    aiList.innerHTML = '';
+    let cfg = getActiveConfig();
+    let bInfo = bikeDatabase[cfg.key];
+    let msgs = [];
+
+    if(cfg.blown) {
+        msgs.push({cls: 'err', text: `🤖 AI Mekanik: Wah parah bos! Mesin jebol total (stang seher putus). Segera lakukan 'REBUILD / GANTI MESIN BARU' di garasi!`});
+    } else {
+        if(engineData.blowRisk > 40) {
+            msgs.push({cls: 'err', text: `🤖 AI Mekanik: Peringatan keras! Ukuran bore ${cfg.bore}mm melebihi batas sweet spot ${bInfo.maxSweetBore}mm. Risiko piston pecah di lintasan sangat tinggi!`});
+        }
+        if(engineData.afr < 11.5) {
+            msgs.push({cls: 'warn', text: `🤖 AI Mekanik: Spuyer terlalu basah (AFR ${engineData.afr.toFixed(1)}). Mesin mberbet dan tenaga ngempos di putaran atas.`});
+        } else if(engineData.afr > 14.0) {
+            msgs.push({cls: 'warn', text: `🤖 AI Mekanik: Spuyer terlalu kering (AFR ${engineData.afr.toFixed(1)}). Suhu melonjak drastis, rawan piston bolong!`});
+        }
+        if(engineData.knockRisk > 25) {
+            msgs.push({cls: 'warn', text: `🤖 AI Mekanik: Terdeteksi ngelitik (Detonasi). Turunkan derajat pengapian di menu Juken atau naikkan oktan bahan bakar.`});
+        }
+        if(msgs.length === 0) {
+            msgs.push({cls: 'ok', text: `🤖 AI Mekanik: Setingan mantap bos! AFR ideal (${engineData.afr.toFixed(1)}), kompresi padat (${engineData.cr.toFixed(1)}:1), siap turun liaran malam ini!`});
+        }
+    }
+
+    msgs.forEach(m => {
+        let li = document.createElement('li');
+        li.className = m.cls;
+        li.innerText = m.text;
+        aiList.appendChild(li);
+    });
 }
 
 function updateHUD() {
     document.getElementById('ui-money').innerText = 'Rp ' + state.money.toLocaleString('id-ID');
+    let cfg = getActiveConfig();
+    let healthEl = document.getElementById('ui-health');
+    if(cfg.blown) {
+        healthEl.innerText = "0% (JEBOL / PECAH)";
+        healthEl.style.color = "var(--red)";
+    } else {
+        let health = Math.max(100 - engineData.blowRisk, 10);
+        healthEl.innerText = `${health}% (Prima)`;
+        healthEl.style.color = health < 50 ? "var(--yellow)" : "var(--green)";
+    }
 }
 
-// Juken Sidebar Navigation
 document.querySelectorAll('.j-btn').forEach(btn => {
     btn.addEventListener('click', () => {
         document.querySelectorAll('.j-btn').forEach(b => b.classList.remove('active'));
@@ -332,19 +427,22 @@ document.querySelectorAll('.features-grid input').forEach(chk => {
 
 function renderShowroom() {
     const grid = document.getElementById('showroom-motor-list');
+    if(!grid) return;
     grid.innerHTML = '';
     Object.keys(bikeDatabase).forEach(k => {
         let b = bikeDatabase[k];
+        let cfg = state.garage[k];
         let card = document.createElement('div');
         card.className = `garage-card ${k === state.activeBike ? 'active' : ''}`;
         card.innerHTML = `
             <strong>${b.name}</strong>
-            <p style="font-size:10px; color:var(--text-muted);">${b.isMatic ? 'Matic CVT' : (b.is2S ? '2-Tak' : '4-Tak')} | Bore Std: ${b.stockBore}mm</p>
-            <div style="margin-top:4px;">
+            <p style="font-size:10px; color:var(--text-muted);">${b.type.toUpperCase()} | Bore Std: ${b.stockBore}mm | Status: ${cfg.blown ? '<span style="color:var(--red)">JEBOL</span>' : 'Sehat'}</p>
+            <div style="margin-top:4px; display:flex; gap:4px;">
                 ${b.unlocked ? 
-                    `<button class="btn-primary" style="padding:4px; width:100%;" onclick="selectMotor('${k}')">${k === state.activeBike ? 'Sedang Dipakai' : 'Pilih Motor'}</button>` :
-                    `<button class="btn-primary" style="padding:4px; width:100%; background:var(--yellow); color:#000;" onclick="buyMotor('${k}')">Beli: Rp ${b.price.toLocaleString('id-ID')}</button>`
+                    `<button class="btn-primary" style="padding:4px; flex:1;" onclick="selectMotor('${k}')">${k === state.activeBike ? 'Dipakai' : 'Pilih'}</button>` :
+                    `<button class="btn-primary" style="padding:4px; flex:1; background:var(--yellow); color:#000;" onclick="buyMotor('${k}')">Beli: Rp ${b.price.toLocaleString('id-ID')}</button>`
                 }
+                ${cfg.blown ? `<button class="btn-danger" style="padding:4px; flex:1;" onclick="rebuildEngine('${k}')">Rebuild (Rp 5 Juta)</button>` : ''}
             </div>
         `;
         grid.appendChild(card);
@@ -368,6 +466,19 @@ function buyMotor(k) {
     saveGame();
     syncUIFromActiveBike();
     alert(`Berhasil membeli ${b.name}!`);
+}
+
+function rebuildEngine(k) {
+    let cost = 5000000;
+    if(state.money < cost) {
+        alert('Kas bengkel kurang untuk biaya rebuild mesin (Rp 5 Juta)!');
+        return;
+    }
+    state.money -= cost;
+    state.garage[k].blown = false;
+    saveGame();
+    syncUIFromActiveBike();
+    alert('Mesin berhasil direbuild total! Blok dan piston baru terpasang.');
 }
 
 document.querySelectorAll('.mode-btn').forEach(btn => {
@@ -402,18 +513,28 @@ document.querySelectorAll('.workshop-panel select, .workshop-panel input').forEa
 // INTERACTIVE DYNO BENCH
 // =========================================================================
 let dynoActive = false, dynoThrottle = 0, dynoRpm = 1500;
-document.getElementById('btn-dyno-gas').addEventListener('mousedown', () => dynoActive = true);
-document.getElementById('btn-dyno-stop').addEventListener('click', () => { dynoActive = false; dynoThrottle = 0; });
+let dynoElGas = document.getElementById('btn-dyno-gas');
+let dynoElStop = document.getElementById('btn-dyno-stop');
+if(dynoElGas) dynoElGas.addEventListener('mousedown', () => dynoActive = true);
+if(dynoElStop) dynoElStop.addEventListener('click', () => { dynoActive = false; dynoThrottle = 0; });
 
 function runDyno() {
     const dCanvas = document.getElementById('dynoCanvas');
+    if(!dCanvas) return;
     const dCtx = dCanvas.getContext('2d');
     dCtx.fillStyle = '#010205';
     dCtx.fillRect(0, 0, dCanvas.width, dCanvas.height);
 
-    if (dynoActive) {
+    let cfg = getActiveConfig();
+    if(dynoActive && !cfg.blown) {
         dynoThrottle = Math.min(1, dynoThrottle + 0.04);
         dynoRpm = Math.min(engineData.maxRpm, dynoRpm + dynoThrottle * 300);
+        if(dynoRpm > engineData.maxRpm * 0.95 && engineData.blowRisk > 50 && Math.random() < 0.03) {
+            cfg.blown = true;
+            dynoActive = false;
+            alert('💥 MESIN JEBOL SAAT DYNO! Piston pecah dan stang seher keluar blok. Segera lakukan Rebuild.');
+            syncUIFromActiveBike();
+        }
     } else {
         dynoThrottle = Math.max(0, dynoThrottle - 0.06);
         dynoRpm = Math.max(1500, dynoRpm - 350);
@@ -435,20 +556,22 @@ function runDyno() {
     document.getElementById('dyno-peak-rpm').innerText = Math.round(dynoRpm).toLocaleString() + ' RPM';
     
     let afrStatEl = document.getElementById('dyno-afr-status');
-    if (Math.abs(engineData.afr - getActiveConfig().targetAfr) < 0.6) {
-        afrStatEl.innerText = `Ideal (${engineData.afr.toFixed(1)})`;
-        afrStatEl.style.color = "var(--green)";
-    } else {
-        afrStatEl.innerText = `Mberbet/Kering (${engineData.afr.toFixed(1)})`;
-        afrStatEl.style.color = "var(--red)";
+    if(afrStatEl) {
+        if (Math.abs(engineData.afr - getActiveConfig().targetAfr) < 0.6) {
+            afrStatEl.innerText = `Ideal (${engineData.afr.toFixed(1)})`;
+            afrStatEl.style.color = "var(--green)";
+        } else {
+            afrStatEl.innerText = `Mberbet/Kering (${engineData.afr.toFixed(1)})`;
+            afrStatEl.style.color = "var(--red)";
+        }
     }
 }
 
 // =========================================================================
-// FISIKA BALAPAN & RENDER KANVAS
+// FISIKA BALAPAN & RENDER KANVAS 2.5D SINEMATIK
 // =========================================================================
 const canvas = document.getElementById('gameCanvas');
-const ctx = canvas.getContext('2d');
+const ctx = canvas ? canvas.getContext('2d') : null;
 
 let raceState = 'IDLE';
 let trackLen = 500;
@@ -456,75 +579,87 @@ let racers = [];
 let player = {
     dist: 0, speed: 0, rpm: 1500, gear: 1,
     throttle: 0, brake: false, wheelie: false, burnout: false,
-    tireTemp: 30, engineTemp: 75, isBlown: false, et: 0, startTime: 0
+    tireTemp: 30, engineTemp: 75, et: 0, startTime: 0
 };
 
 window.addEventListener('keydown', (e) => {
-    if (e.code === 'KeyW') { player.throttle = 1; document.getElementById('ctrl-gas').classList.add('active'); }
-    if (e.code === 'KeyS') { player.brake = true; document.getElementById('ctrl-brake').classList.add('active'); }
-    if (e.code === 'KeySpace') { player.wheelie = true; document.getElementById('ctrl-wheelie').classList.add('active'); e.preventDefault(); }
-    if (e.code === 'KeyB') { player.burnout = true; document.getElementById('ctrl-burnout').classList.add('active'); }
+    if (e.code === 'KeyW') { player.throttle = 1; let el = document.getElementById('ctrl-gas'); if(el) el.classList.add('active'); }
+    if (e.code === 'KeyS') { player.brake = true; let el = document.getElementById('ctrl-brake'); if(el) el.classList.add('active'); }
+    if (e.code === 'KeySpace') { player.wheelie = true; let el = document.getElementById('ctrl-wheelie'); if(el) el.classList.add('active'); e.preventDefault(); }
+    if (e.code === 'KeyB') { player.burnout = true; let el = document.getElementById('ctrl-burnout'); if(el) el.classList.add('active'); }
 });
 
 window.addEventListener('keyup', (e) => {
-    if (e.code === 'KeyW') { player.throttle = 0; document.getElementById('ctrl-gas').classList.remove('active'); }
-    if (e.code === 'KeyS') { player.brake = false; document.getElementById('ctrl-brake').classList.remove('active'); }
-    if (e.code === 'KeySpace') { player.wheelie = false; document.getElementById('ctrl-wheelie').classList.remove('active'); }
-    if (e.code === 'KeyB') { player.burnout = false; document.getElementById('ctrl-burnout').classList.remove('active'); }
+    if (e.code === 'KeyW') { player.throttle = 0; let el = document.getElementById('ctrl-gas'); if(el) el.classList.remove('active'); }
+    if (e.code === 'KeyS') { player.brake = false; let el = document.getElementById('ctrl-brake'); if(el) el.classList.remove('active'); }
+    if (e.code === 'KeySpace') { player.wheelie = false; let el = document.getElementById('ctrl-wheelie'); if(el) el.classList.remove('active'); }
+    if (e.code === 'KeyB') { player.burnout = false; let el = document.getElementById('ctrl-burnout'); if(el) el.classList.remove('active'); }
 });
 
-document.getElementById('btn-start-race').addEventListener('click', () => {
-    trackLen = parseInt(document.getElementById('sel-track-len').value);
-    raceState = 'COUNTDOWN';
+let startBtn = document.getElementById('btn-start-race');
+if(startBtn) {
+    startBtn.addEventListener('click', () => {
+        let cfg = getActiveConfig();
+        if(cfg.blown) {
+            alert('Tidak bisa balapan! Mesin motor kamu jebol. Lakukan Rebuild / Ganti Mesin di menu Garasi.');
+            return;
+        }
+        trackLen = parseInt(document.getElementById('sel-track-len').value);
+        raceState = 'COUNTDOWN';
 
-    document.getElementById('btn-start-race').style.display = 'none';
-    document.getElementById('btn-reset-race').style.display = 'inline-block';
-    document.getElementById('start-tree').style.display = 'flex';
-    document.querySelectorAll('.bulb').forEach(b => b.classList.remove('on'));
+        document.getElementById('btn-start-race').style.display = 'none';
+        document.getElementById('btn-reset-race').style.display = 'inline-block';
+        document.getElementById('start-tree').style.display = 'flex';
+        document.querySelectorAll('.bulb').forEach(b => b.classList.remove('on'));
 
-    player = { dist: 0, speed: 0, rpm: 1500, gear: 1, throttle: 0, brake: false, wheelie: false, burnout: false, tireTemp: 30, engineTemp: 75, isBlown: false, et: 0, startTime: 0 };
-    
-    racers = [];
-    let count = document.getElementById('sel-race-mode').value === 'liaran' ? 5 : 1;
-    for (let i = 0; i < count; i++) {
-        racers.push({ name: `Lawan #${i+1}`, dist: 0, speed: 0, topSpeed: 140 + i * 18, power: 25 + i * 8, color: ['#38bdf8','#22c55e','#eab308','#a855f7','#ef4444'][i], finished: false });
-    }
+        player = { dist: 0, speed: 0, rpm: 1500, gear: 1, throttle: 0, brake: false, wheelie: false, burnout: false, tireTemp: 30, engineTemp: 75, et: 0, startTime: 0 };
+        
+        racers = [];
+        let mode = document.getElementById('sel-race-mode').value;
+        let count = (mode === 'liaran') ? 5 : 1;
+        for (let i = 0; i < count; i++) {
+            racers.push({ name: `Lawan #${i+1}`, dist: 0, speed: 0, topSpeed: 140 + i * 18, power: 25 + i * 8, color: ['#38bdf8','#22c55e','#eab308','#a855f7','#ef4444'][i], finished: false });
+        }
 
-    document.getElementById('race-banner').innerText = 'PERHATIKAN LAMPU START...';
+        document.getElementById('race-banner').innerText = 'PERHATIKAN LAMPU START...';
 
-    setTimeout(() => document.getElementById('bulb-pre').classList.add('on'), 500);
-    setTimeout(() => document.getElementById('bulb-1').classList.add('on'), 1400);
-    setTimeout(() => document.getElementById('bulb-2').classList.add('on'), 2200);
-    setTimeout(() => document.getElementById('bulb-3').classList.add('on'), 3000);
-    setTimeout(() => {
-        if (raceState !== 'COUNTDOWN') return;
-        document.getElementById('bulb-go').classList.add('on');
-        raceState = 'RACING';
-        player.startTime = performance.now();
-        document.getElementById('race-banner').innerText = '🔥 GO! GAS POL!';
-    }, 3800);
-});
+        setTimeout(() => document.getElementById('bulb-pre').classList.add('on'), 500);
+        setTimeout(() => document.getElementById('bulb-1').classList.add('on'), 1400);
+        setTimeout(() => document.getElementById('bulb-2').classList.add('on'), 2200);
+        setTimeout(() => document.getElementById('bulb-3').classList.add('on'), 3000);
+        setTimeout(() => {
+            if (raceState !== 'COUNTDOWN') return;
+            document.getElementById('bulb-go').classList.add('on');
+            raceState = 'RACING';
+            player.startTime = performance.now();
+            document.getElementById('race-banner').innerText = '🔥 GO! GAS POL!';
+        }, 3800);
+    });
+}
 
-document.getElementById('btn-reset-race').addEventListener('click', () => {
-    raceState = 'IDLE';
-    document.getElementById('start-tree').style.display = 'none';
-    document.getElementById('btn-start-race').style.display = 'inline-block';
-    document.getElementById('btn-reset-race').style.display = 'none';
-    document.getElementById('race-banner').innerText = 'GARASI SIAP.';
-});
+let resetBtn = document.getElementById('btn-reset-race');
+if(resetBtn) {
+    resetBtn.addEventListener('click', () => {
+        raceState = 'IDLE';
+        document.getElementById('start-tree').style.display = 'none';
+        document.getElementById('btn-start-race').style.display = 'inline-block';
+        document.getElementById('btn-reset-race').style.display = 'none';
+        document.getElementById('race-banner').innerText = 'GARASI SIAP.';
+    });
+}
 
 function updatePhysics() {
     const dt = 0.016;
     let cfg = getActiveConfig();
     let bInfo = bikeDatabase[cfg.key];
 
-    if (raceState === 'RACING' && !player.isBlown) {
-        player.engineTemp += (player.throttle * (player.rpm / engineData.maxRpm) * 0.1) * dt;
-        if (player.engineTemp > 125 || (engineData.blowRisk > 45 && player.rpm >= engineData.maxRpm * 0.98 && Math.random() < 0.025)) {
-            player.isBlown = true;
-            document.getElementById('ui-health').innerText = "JEBOL (Piston Pecah)";
+    if (raceState === 'RACING' && !cfg.blown) {
+        player.engineTemp += (player.throttle * (player.rpm / engineData.maxRpm) * 0.12) * dt;
+        if (player.engineTemp > 120 || (engineData.blowRisk > 42 && player.rpm >= engineData.maxRpm * 0.98 && Math.random() < 0.03)) {
+            cfg.blown = true;
+            document.getElementById('ui-health').innerText = "JEBOL (Stang Seher Putus)";
             document.getElementById('ui-health').style.color = "var(--red)";
-            document.getElementById('race-banner').innerText = `💥 MESIN JEBOL! Setingan bore terlalu ekstrem atau overheat (${Math.round(player.engineTemp)}°C).`;
+            document.getElementById('race-banner').innerText = `💥 MESIN JEBOL DI LINTASAN! Suhu ${Math.round(player.engineTemp)}°C / Detonasi ekstrem. Motor harus direbuild di garasi!`;
             return;
         }
 
@@ -562,52 +697,62 @@ function updatePhysics() {
 
         if (player.dist >= trackLen) {
             raceState = 'FINISHED';
-            state.money += 4000000;
+            state.money += 5000000;
             saveGame();
-            document.getElementById('race-banner').innerText = `🏆 FINIS! Waktu: ${player.et.toFixed(3)}s | Hadiah +Rp 4 Juta`;
+            document.getElementById('race-banner').innerText = `🏆 FINIS! Waktu: ${player.et.toFixed(3)}s | Hadiah Liaran +Rp 5 Juta`;
         }
     }
 
-    document.getElementById('tel-rpm').innerText = Math.round(player.rpm).toLocaleString('id-ID');
-    document.getElementById('tel-rpm-bar').style.width = Math.min(100, (player.rpm / engineData.maxRpm) * 100) + '%';
-    document.getElementById('tel-speed').innerHTML = `${player.speed.toFixed(1)} <small>km/j</small>`;
-    document.getElementById('tel-dist').innerText = `Jarak: ${player.dist.toFixed(1)} / ${trackLen}m`;
-    document.getElementById('tel-gear').innerText = bInfo.isMatic ? 'AT' : 'M';
-    document.getElementById('tel-temp').innerText = Math.round(player.engineTemp) + '°C';
-    document.getElementById('tel-knock').innerText = `${engineData.knockRisk}%`;
-    document.getElementById('gas-state').innerText = Math.round(player.throttle * 100) + '%';
+    let rpmEl = document.getElementById('tel-rpm');
+    if(rpmEl) rpmEl.innerText = Math.round(player.rpm).toLocaleString('id-ID');
+    let rpmBar = document.getElementById('tel-rpm-bar');
+    if(rpmBar) rpmBar.style.width = Math.min(100, (player.rpm / engineData.maxRpm) * 100) + '%';
+    let speedEl = document.getElementById('tel-speed');
+    if(speedEl) speedEl.innerHTML = `${player.speed.toFixed(1)} <small>km/j</small>`;
+    let distEl = document.getElementById('tel-dist');
+    if(distEl) distEl.innerText = `Jarak: ${player.dist.toFixed(1)} / ${trackLen}m`;
+    let gearEl = document.getElementById('tel-gear');
+    if(gearEl) gearEl.innerText = bInfo.type === 'matic' ? 'AT' : 'M';
+    let tempEl = document.getElementById('tel-temp');
+    if(tempEl) tempEl.innerText = Math.round(player.engineTemp) + '°C';
+    let knockEl = document.getElementById('tel-knock');
+    if(knockEl) knockEl.innerText = `${engineData.knockRisk}%`;
+    let gasEl = document.getElementById('gas-state');
+    if(gasEl) gasEl.innerText = Math.round(player.throttle * 100) + '%';
 }
 
 function renderBikeSprite(x, y, color) {
+    if(!ctx) return;
     ctx.save();
     ctx.translate(x, y);
     ctx.fillStyle = '#0f172a';
-    ctx.beginPath(); ctx.arc(-22, 12, 12, 0, Math.PI * 2); ctx.fill();
-    ctx.beginPath(); ctx.arc(22, 12, 12, 0, Math.PI * 2); ctx.fill();
-    ctx.strokeStyle = '#94a3b8'; ctx.lineWidth = 1.5;
-    ctx.beginPath(); ctx.arc(-22, 12, 6, 0, Math.PI * 2); ctx.stroke();
-    ctx.beginPath(); ctx.arc(22, 12, 6, 0, Math.PI * 2); ctx.stroke();
+    ctx.beginPath(); ctx.arc(-24, 12, 12, 0, Math.PI * 2); ctx.fill();
+    ctx.beginPath(); ctx.arc(24, 12, 12, 0, Math.PI * 2); ctx.fill();
+    ctx.strokeStyle = '#38bdf8'; ctx.lineWidth = 1.5;
+    ctx.beginPath(); ctx.arc(-24, 12, 6, 0, Math.PI * 2); ctx.stroke();
+    ctx.beginPath(); ctx.arc(24, 12, 6, 0, Math.PI * 2); ctx.stroke();
     ctx.fillStyle = color;
     ctx.beginPath();
-    ctx.moveTo(-28, 4);
-    ctx.lineTo(-12, -14);
-    ctx.lineTo(24, -8);
-    ctx.lineTo(30, 8);
-    ctx.lineTo(-24, 10);
+    ctx.moveTo(-32, 4);
+    ctx.lineTo(-14, -16);
+    ctx.lineTo(26, -8);
+    ctx.lineTo(34, 8);
+    ctx.lineTo(-28, 10);
     ctx.closePath();
     ctx.fill();
     ctx.fillStyle = '#f8fafc';
-    ctx.beginPath(); ctx.arc(2, -18, 7, 0, Math.PI * 2); ctx.fill();
-    ctx.fillRect(-8, -14, 18, 8);
+    ctx.beginPath(); ctx.arc(2, -20, 7, 0, Math.PI * 2); ctx.fill();
+    ctx.fillRect(-8, -15, 20, 8);
     ctx.restore();
 }
 
 function renderCanvas() {
+    if(!ctx || !canvas) return;
     ctx.fillStyle = '#010205';
     ctx.fillRect(0, 0, canvas.width, canvas.height);
 
     ctx.fillStyle = '#ffffff';
-    for (let i = 0; i < 30; i++) {
+    for (let i = 0; i < 35; i++) {
         let sx = (i * 45 - player.dist * 0.15) % canvas.width;
         if (sx < 0) sx += canvas.width;
         ctx.fillRect(sx, (i * 16) % 110, 1.5, 1.5);
